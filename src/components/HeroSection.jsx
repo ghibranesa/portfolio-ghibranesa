@@ -262,7 +262,7 @@ const HeroSection = memo(function HeroSection({ isRevealed = true }) {
           </h2>
 
           <p className="font-sans text-base text-black/60 max-w-xl leading-7 mt-2 px-4">
-            Network Engineer with expertise in enterprise networks, NGFW, SD-WAN, and hybrid cloud connectivity. Skilled in routing/switching, multi-vendor management, and network security, with a strong Telecommunication Engineering foundation in FTTx, RF, and IoT systems.
+            Network Engineer with proven experience in enterprise multi-vendor environments — managing FortiGate NGFW, SD-WAN, and hybrid cloud connectivity across on-premise and distributed infrastructure. Certified in Fortinet, Cisco, Ruijie, AWS, and OCI.
           </p>
         </Gsap.div>
 
