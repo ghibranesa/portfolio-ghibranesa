@@ -107,7 +107,7 @@ const experiences = [
     company: 'Himpunan Mahasiswa Islam (HMI) Komisariat Polines',
     logo: '/images/organizations/hmi-polines.png',
     role: 'General Secretary',
-    period: 'Jun 2025 - Present',
+    period: 'Jun 2025 - Nov 2026',
     impact: 'Managed central administrative operations across 105+ official letters and 2 major proposals while coordinating 15+ executive meetings to ensure organizational reporting transparency.',
     stack: [
       'Administrative Management',

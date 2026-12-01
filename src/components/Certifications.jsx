@@ -43,20 +43,25 @@ const certifications = [
     documentLabel: 'View Certificate',
   },
   {
-    name: 'Cisco CCNA NetAcad ITN & SRWE',
+    name: 'Cisco CCNA NetAcad ITN, SRWE & ENSA',
     logo: '/images/skills/cisco.png',
     issuer: 'Cisco',
     program: 'Cisco Networking Academy',
-    period: '2024 - 2025',
+    period: '2024 - 2026',
     credentialId: null,
-    impact: 'Two-part Cisco Networking Academy curriculum covering networking fundamentals and advanced switching and routing, validating a solid foundation in IP addressing, VLANs, routing protocols, and wireless LAN design.',
-    tags: ['Cisco', 'Networking', 'Routing', 'Switching', 'VLANs', 'OSPF', 'Wireless LAN', 'IPv4', 'IPv6', 'CCNA'],
-    description: [
-      'Studied networking fundamentals including OSI model layers, TCP/IP stack, IP addressing, subnetting, and basic router and switch configuration using Cisco IOS, with hands-on practice via Packet Tracer simulations.',
-      'Gained in-depth knowledge of VLANs, inter-VLAN routing, STP, EtherChannel, DHCPv4/v6, wireless LAN security protocols, and redundancy protocols such as HSRP.',
-      'Covered scalable network design using static and dynamic routing with OSPF, and wireless controller and access point deployment.',
+    impact: 'Complete three-part Cisco Networking Academy curriculum covering networking fundamentals, advanced switching and routing, and enterprise networking with security and automation — validating end-to-end skills from IP addressing and VLANs to dynamic routing, WAN technologies, QoS, network security, and network virtualization.',
+    tags: [
+      'Cisco', 'CCNA', 'Routing', 'Switching', 'VLANs', 'OSPF', 'EIGRP',
+      'BGP', 'NAT', 'WAN', 'QoS', 'ACL', 'Network Security', 'VPN',
+      'Network Automation', 'Virtualization', 'IPv4', 'IPv6', 'Wireless LAN'
     ],
-    documentUrl: 'https://drive.google.com/file/d/1BHA-BIEW-HJN-JhqGXXRFLJXY_VRflHQ/view?usp=sharing',
+    description: [
+      'Mastered networking fundamentals including OSI model, TCP/IP stack, IP addressing, subnetting, and Cisco IOS router and switch configuration, with hands-on practice via Packet Tracer simulations covering VLANs, inter-VLAN routing, STP, EtherChannel, DHCPv4/v6, HSRP, and wireless LAN security protocols.',
+      'Implemented dynamic routing and scalable network architecture using OSPF multi-area, EIGRP, and BGP fundamentals, alongside WAN technologies and Network Address Translation (NAT) strategies for enterprise-grade connectivity.',
+      'Applied network security and access control through ACL configuration, VPN fundamentals, and security best practices, while configuring Quality of Service (QoS) policies and traffic prioritization to manage bandwidth and ensure mission-critical application performance.',
+      'Explored network virtualization concepts and automation basics including SDN architecture, network programmability, and infrastructure-as-code principles for modern scalable enterprise environments.',
+    ],
+    documentUrl: 'https://drive.google.com/file/d/1hwByNEbX9IOIIytuRgF8wicotV4LjBJj/view?usp=drive_link',
     documentLabel: 'View Certificate',
   },
   {
