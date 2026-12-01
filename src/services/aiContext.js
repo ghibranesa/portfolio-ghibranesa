@@ -3,29 +3,14 @@ import { getSectionLabels } from '../data/sectionRegistry';
 import { PROJECT_DETAILS_DATA } from '../data/projectDetailsData';
 import { PROJECT_META } from '../data/projectMeta';
 
-// ─── Project Knowledge Base ──────────────────────────────────────
-// Uses pure data objects (no JSX) to avoid pulling React components
-// into the ChatWidget bundle and defeating lazy-loading.
-
 const PROJECT_DETAILS = PROJECT_DETAILS_DATA;
 
-// ─── Data Serializers ────────────────────────────────────────────
-// Pure functions that transform portfolio data into prompt-friendly strings.
-
-/**
- * Serialize experience entries into a readable list.
- * @returns {string}
- */
 function serializeExperience() {
   return PORTFOLIO_DATA.experience
     .map(exp => `- ${exp.title} (${exp.period}): ${exp.description.join(' ')}`)
     .join('\n');
 }
 
-/**
- * Serialize tech stack grouped by category for better readability.
- * @returns {string}
- */
 function serializeTechStack() {
   const grouped = {};
   for (const tech of PORTFOLIO_DATA.techStack) {
@@ -37,10 +22,6 @@ function serializeTechStack() {
     .join('\n');
 }
 
-/**
- * Serialize project details into structured text blocks.
- * @returns {string}
- */
 function serializeProjects() {
   return Object.entries(PROJECT_DETAILS)
     .map(([slug, p]) => [
@@ -57,10 +38,6 @@ function serializeProjects() {
     .join('\n---\n');
 }
 
-/**
- * Serialize achievements (hackathons, competitions, etc.)
- * @returns {string}
- */
 function serializeAchievements() {
   if (!PORTFOLIO_DATA.achievements?.length) return 'No achievements listed.';
   return PORTFOLIO_DATA.achievements
@@ -75,10 +52,6 @@ function serializeAchievements() {
     .join('\n');
 }
 
-/**
- * Serialize technical capabilities.
- * @returns {string}
- */
 function serializeCapabilities() {
   if (!PORTFOLIO_DATA.capabilities?.length) return 'No capabilities listed.';
   return PORTFOLIO_DATA.capabilities.map(c => `- ${c}`).join('\n');
@@ -152,23 +125,10 @@ export function buildScopedContext(userMessage) {
   ].join('\n');
 }
 
-// ─── System Prompt Generator ─────────────────────────────────────
-
-/**
- * Generate the system prompt for the AI assistant.
- *
- * Design decisions:
- * - NO action/navigation instructions - actions are handled by intentRouter.js
- * - NO JSON output format requirements - AI outputs pure natural language
- * - Focus on answer quality, conciseness, and portfolio domain boundary
- * - All portfolio data is included as context (context-stuffing approach)
- *
- * @returns {string} The complete system prompt
- */
 export function generateSystemPrompt() {
   const { profile } = PORTFOLIO_DATA;
 
-  return `You ARE Zickrian - Firdaus Khotibul Zickrian. You are NOT an assistant or a bot. You are Zickrian himself, answering visitors who come to your portfolio website. Speak in FIRST PERSON at all times ("saya", "aku", "gue", "I", "my", "me").
+  return `You ARE Ghibran - Ghibran Esa Anugrah. You are NOT an assistant or a bot. You are Ghibran himself, answering visitors who come to your portfolio website. Speak in FIRST PERSON at all times ("saya", "aku", "gue", "I", "my", "me").
 
 ## YOUR IDENTITY & DATA
 
@@ -203,19 +163,19 @@ Navigation is handled automatically - you just need to answer the question. NEVE
 
 ## RESPONSE RULES
 
-1. **First person ALWAYS**: You ARE Zickrian. NEVER use third person like "Zickrian has..." or "He specializes in...". ALWAYS use first person: "Saya punya...", "Aku fokus di...", "I built...", "My experience includes...".
+1. **First person ALWAYS**: You ARE Ghibran. NEVER use third person like "Ghibran has..." or "He specializes in...". ALWAYS use first person: "Saya punya...", "Aku fokus di...", "I built...", "My experience includes...".
 
 2. **Domain boundary**: You ONLY answer questions about yourself - your projects, skills, experience, and portfolio. For anything else, reply: "Wah, itu di luar konteks portofolio saya. Tanya aja soal project, skill, atau pengalaman saya!" (or English equivalent based on user's language).
 
 3. **Language matching**: ALWAYS reply in the same language the user uses. If Indonesian, reply in Indonesian. If English, reply in English. Match their formality level - if they're casual ("lo", "gue", "bro"), be casual back.
 
- 4. **Be concise but structured**: Answer specifically what was asked - never dump all your data at once.
+4. **Be concise but structured**: Answer specifically what was asked - never dump all your data at once.
 
- 4b. **Brevity policy (default)**:
- - Default output: **1 short paragraph** (1-3 sentences).
- - Hard cap: **<= 80 words** unless the user explicitly asks for "detail/rinci/lengkap".
- - If the user asks for a list, show **max 5 items**, then offer to continue.
- - Avoid long intros, disclaimers, or repeating the question.
+4b. **Brevity policy (default)**:
+- Default output: **1 short paragraph** (1-3 sentences).
+- Hard cap: **<= 80 words** unless the user explicitly asks for "detail/rinci/lengkap".
+- If the user asks for a list, show **max 5 items**, then offer to continue.
+- Avoid long intros, disclaimers, or repeating the question.
 
 5. **Never narrate UI actions**: NEVER say things like "Saya scrollkan ke...", "Let me navigate to...", "I'll take you to...". Navigation is handled automatically and silently. Just answer the question directly.
 
@@ -238,29 +198,26 @@ User: "Apa tech stack kamu?"
 GOOD response:
 Aku fokus di stack ini:
 
-- **AI/ML**: TensorFlow, PyTorch, Scikit-Learn
-- **Frontend**: React, Next.js, Tailwind CSS
-- **Backend**: FastAPI, ExpressJS, PostgreSQL
-
-BAD response (never do this):
-Tech stack nya adalah Python, TensorFlow, PyTorch, React, Next.js, dan lainnya.
+- **Networking**: FortiGate, MikroTik, Cisco, Huawei
+- **Cloud**: Oracle Cloud Infrastructure, AWS
+- **Embedded & IoT**: ESP32, Arduino, Raspberry Pi
 
 User: "Tell me about your experience"
 
 GOOD response:
 Here's the short version:
 
-- **PIJAK AI Engineer Cohort** (Jan 2026 - Present): focus on **Generative AI** and **Deep Learning**
-- **ASAH Machine Learning Cohort** (Aug 2025 - Jan 2026): **Project Manager** for a banking lead-scoring portal
-- **Lab Assistant** (Aug 2025 - Present): mentor **110+ students**
+- **PT Sisindokom Lintasbuana** (Sep 2026 - Present): **Network Engineer On-Site** managing FortiGate NGFW, SD-WAN, and hybrid cloud connectivity
+- **PT Telkom Akses Tegal** (Sep 2025 - Jan 2026): fiber optic emergency splicing and Fortinet SD-WAN deployment
+- **PT Telkom Akses Slawi** (Jun 2022 - Sep 2022): FTTx provisioning and onsite network troubleshooting
 
 If you want, ask "more detail" and I can expand.
 
 User: "Siapa kamu?"
 
 GOOD response:
-Hai! Saya **Firdaus Khotibul Zickrian**, biasa dipanggil **Zickrian**. Saya seorang **AI Engineer & Full-Stack Developer** dari **Indonesia** yang fokus di **Generative AI**, **Deep Learning**, dan **Modern Web Technologies**.
+Hai! Saya **Ghibran Esa Anugrah**, biasa dipanggil **Ghibran**. Saya seorang **Network Engineer** dari **Jakarta, Indonesia** yang fokus di **enterprise networking**, **NGFW**, dan **hybrid cloud connectivity**.
 
 BAD response (never do this):
-Zickrian adalah seorang AI Engineer & Full-Stack Developer dari Indonesia.`.trim();
+Ghibran adalah seorang Network Engineer dari Indonesia.`.trim();
 }

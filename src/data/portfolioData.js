@@ -19,7 +19,7 @@ export const PORTFOLIO_DATA = {
     profile: {
         name: "Ghibran",
         role: "Network Engineer",
-        bio: "Network Engineer dedicated to building and maintaining reliable enterprise infrastructure. Managing daily network operations, multi-vendor routing and switching, Next-Generation Firewalls, SD-WAN optimization, and secure hybrid cloud connectivity to ensure high system availability and seamless business operations.",
+        bio: "Network Engineer experienced in enterprise multi-vendor environments — FortiGate NGFW, SD-WAN, and hybrid cloud connectivity. Certified in Fortinet, Cisco, Oracle Cloud, and AWS, with a solid engineering foundation across FTTx, embedded systems, IoT, and digital signal processing.",
         location: "Jakarta, Indonesia",
         email: "ghibranesa71576@gmail.com",
         socials: {
@@ -27,7 +27,38 @@ export const PORTFOLIO_DATA = {
             linkedin: "ghibranesa"
         }
     },
-    experience: [],
+    experience: [
+        {
+            company: "PT Sisindokom Lintasbuana",
+            role: "Network Engineer On-Site",
+            period: "Sep 2026 - Present",
+            description: ["Deployed onsite at PT Alia Digital Printex / Modinity Group under TELIN project, managing FortiGate NGFW, MikroTik routers, H3C switches, Fortinet SD-WAN, and GCP HA Cloud VPN with BGP dynamic routing."]
+        },
+        {
+            company: "PT Telkom Akses Service Area Tegal",
+            role: "Intern Staff",
+            period: "Sep 2025 - Jan 2026",
+            description: ["Executed emergency fusion splicing on a 144-core fiber optic feeder cable, deployed Fortinet SD-WAN for enterprise clients, and maintained FTTx infrastructure with 99%+ network availability."]
+        },
+        {
+            company: "PT Telkom Akses Slawi",
+            role: "Intern Staff",
+            period: "Jun 2022 - Sep 2022",
+            description: ["Provisioned 30+ IndiHome and IndiBiz subscribers with full ONT/STB deployment and maintained 95%+ SLA compliance across all onsite network incident resolutions."]
+        },
+        {
+            company: "Keluarga Mahasiswa Bidikmisi Politeknik Negeri Semarang",
+            role: "President",
+            period: "Sep 2024 - Sep 2025",
+            description: ["Directed an executive board of 50+ members across 13 programs and secured sponsorships from 8 corporate partners to fund 2 flagship organizational events."]
+        },
+        {
+            company: "Himpunan Mahasiswa Islam (HMI) Komisariat Polines",
+            role: "General Secretary",
+            period: "Jun 2025 - Nov 2025",
+            description: ["Managed central administrative operations across 105+ official letters and 2 major proposals while coordinating 15+ executive meetings."]
+        },
+    ],
     techStack: [
         // Networking & Telecommunications
         { name: "Cisco", category: "Networking & Telecommunications" },
@@ -172,11 +203,11 @@ export const PORTFOLIO_DATA = {
         }
     ],
     capabilities: [
-        "Enterprise Networking & Security",
-        "SD-WAN & Hybrid Cloud",
-        "FTTx & Fiber Optics",
-        "RF & Wireless",
-        "Embedded & IoT Systems",
-        "Web Application Development"
-    ]
+        "Enterprise Networking & Multi-Vendor Management",
+        "NGFW & Network Security (FortiGate)",
+        "SD-WAN & Hybrid Cloud Connectivity",
+        "FTTx & Fiber Optic Infrastructure",
+        "Cloud Networking",
+        "RF, IoT & Embedded Systems",
+    ],
 };
