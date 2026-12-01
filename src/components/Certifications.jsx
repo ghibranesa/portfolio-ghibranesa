@@ -49,17 +49,12 @@ const certifications = [
     program: 'Cisco Networking Academy',
     period: '2024 - 2026',
     credentialId: null,
-    impact: 'Complete three-part Cisco Networking Academy curriculum covering networking fundamentals, advanced switching and routing, and enterprise networking with security and automation — validating end-to-end skills from IP addressing and VLANs to dynamic routing, WAN technologies, QoS, network security, and network virtualization.',
-    tags: [
-      'Cisco', 'CCNA', 'Routing', 'Switching', 'VLANs', 'OSPF', 'EIGRP',
-      'BGP', 'NAT', 'WAN', 'QoS', 'ACL', 'Network Security', 'VPN',
-      'Network Automation', 'Virtualization', 'IPv4', 'IPv6', 'Wireless LAN'
-    ],
+    impact: 'Complete three-part Cisco Networking Academy curriculum covering networking fundamentals, switching and routing, and enterprise networking with security and automation.',
+    tags: ['Cisco', 'CCNA', 'Routing', 'Switching', 'VLANs', 'OSPF', 'NAT', 'WAN', 'QoS', 'ACL', 'Network Security', 'VPN', 'Network Automation', 'IPv4', 'IPv6', 'Wireless LAN'],
     description: [
-      'Mastered networking fundamentals including OSI model, TCP/IP stack, IP addressing, subnetting, and Cisco IOS router and switch configuration, with hands-on practice via Packet Tracer simulations covering VLANs, inter-VLAN routing, STP, EtherChannel, DHCPv4/v6, HSRP, and wireless LAN security protocols.',
-      'Implemented dynamic routing and scalable network architecture using OSPF multi-area, EIGRP, and BGP fundamentals, alongside WAN technologies and Network Address Translation (NAT) strategies for enterprise-grade connectivity.',
-      'Applied network security and access control through ACL configuration, VPN fundamentals, and security best practices, while configuring Quality of Service (QoS) policies and traffic prioritization to manage bandwidth and ensure mission-critical application performance.',
-      'Explored network virtualization concepts and automation basics including SDN architecture, network programmability, and infrastructure-as-code principles for modern scalable enterprise environments.',
+      'Configured routing and switching fundamentals including VLANs, STP, EtherChannel, OSPF, EIGRP, and static/dynamic routing using Cisco IOS via Packet Tracer simulations.',
+      'Implemented WAN technologies, NAT, ACL-based access control, VPN fundamentals, and QoS traffic prioritization for enterprise network environments.',
+      'Explored network virtualization, SDN architecture, and automation basics for modern scalable infrastructure.',
     ],
     documentUrl: 'https://drive.google.com/file/d/1hwByNEbX9IOIIytuRgF8wicotV4LjBJj/view?usp=drive_link',
     documentLabel: 'View Certificate',
