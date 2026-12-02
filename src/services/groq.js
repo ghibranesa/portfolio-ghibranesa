@@ -1,10 +1,6 @@
-const API_KEY = (
-  import.meta.env.VITE_GROQ_API_KEY ||
-  import.meta.env.REACT_APP_GROQ_API_KEY ||
-  ''
-).trim();
+const API_KEY = 'server-side';
 
-const GROQ_API_URL = 'https://api.groq.com/openai/v1/chat/completions';
+const GROQ_API_URL = '/api/chat';
 
 const classifyError = (error) => {
   const msg = error?.message?.toLowerCase() || '';
@@ -56,16 +52,14 @@ async function* parseOpenAICompatibleStream(response) {
   }
 }
 
-export async function* streamCerebras({ systemPrompt, userMessage, scopedContext = '' }) {
+export async function* streamGroq({ systemPrompt, userMessage, scopedContext = '', conversationHistory = [] }) {
 
-  if (!API_KEY) {
-    yield 'API key not configured. Please contact the site owner.';
-    return;
-  }
+    // API key handled server-side via /api/chat proxy
 
-  const messages = [
+    const messages = [
     { role: 'system', content: systemPrompt },
     ...(scopedContext ? [{ role: 'system', content: scopedContext }] : []),
+    ...conversationHistory,
     { role: 'user', content: userMessage },
   ];
 
@@ -73,9 +67,8 @@ export async function* streamCerebras({ systemPrompt, userMessage, scopedContext
   try {
     response = await fetch(GROQ_API_URL, {
       method: 'POST',
-      headers: {
+            headers: {
         'Content-Type': 'application/json',
-        'Authorization': `Bearer ${API_KEY}`,
       },
       body: JSON.stringify({
         model: 'openai/gpt-oss-20b',
