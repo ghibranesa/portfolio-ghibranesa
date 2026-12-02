@@ -57,8 +57,6 @@ async function* parseOpenAICompatibleStream(response) {
 }
 
 export async function* streamCerebras({ systemPrompt, userMessage, scopedContext = '' }) {
-  console.log('systemPrompt length:', systemPrompt?.length);
-  console.log('systemPrompt preview:', systemPrompt?.slice(0, 100));
 
   if (!API_KEY) {
     yield 'API key not configured. Please contact the site owner.';
