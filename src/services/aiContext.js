@@ -7,7 +7,7 @@ const PROJECT_DETAILS = PROJECT_DETAILS_DATA;
 
 function serializeExperience() {
   return PORTFOLIO_DATA.experience
-    .map(exp => `- ${exp.title} (${exp.period}): ${exp.description.join(' ')}`)
+    .map(exp => `- ${exp.role} at ${exp.company} (${exp.period}): ${exp.description.join(' ')}`)
     .join('\n');
 }
 
@@ -32,7 +32,7 @@ function serializeProjects() {
       `Stack: ${p.stack.join(', ')}`,
       `Features: ${p.features.join('; ')}`,
       `Impact: ${p.impact.join('; ')}`,
-      `Links: Live (${p.links.live || 'N/A'}), Repo (${p.links.repo || 'N/A'})`,
+      `Links: Live (${p.links?.live || 'N/A'}), Repo (${p.links?.repo || 'N/A'})`,
       p.notes ? `Notes: ${p.notes}` : '',
     ].filter(Boolean).join('\n'))
     .join('\n---\n');

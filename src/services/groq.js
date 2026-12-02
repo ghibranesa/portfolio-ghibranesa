@@ -1,3 +1,5 @@
+console.log('GROQ KEY:', import.meta.env.VITE_GROQ_API_KEY);
+
 const API_KEY = (
   import.meta.env.VITE_GROQ_API_KEY ||
   import.meta.env.REACT_APP_GROQ_API_KEY ||
@@ -57,6 +59,9 @@ async function* parseOpenAICompatibleStream(response) {
 }
 
 export async function* streamCerebras({ systemPrompt, userMessage, scopedContext = '' }) {
+  console.log('systemPrompt length:', systemPrompt?.length);
+  console.log('systemPrompt preview:', systemPrompt?.slice(0, 100));
+
   if (!API_KEY) {
     yield 'API key not configured. Please contact the site owner.';
     return;
@@ -77,7 +82,7 @@ export async function* streamCerebras({ systemPrompt, userMessage, scopedContext
         'Authorization': `Bearer ${API_KEY}`,
       },
       body: JSON.stringify({
-        model: 'llama-3.3-70b-versatile',
+        model: 'openai/gpt-oss-20b',
         max_tokens: 1000,
         temperature: 0.7,
         stream: true,

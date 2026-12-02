@@ -2,6 +2,7 @@ import { lazy, Suspense, useState, useRef, useEffect, useCallback } from "react"
 import { X, Terminal, Copy, Check } from "lucide-react";
 import { useNavigate, useLocation } from "react-router-dom";
 import { streamCerebras } from "../services/groq";
+import { generateSystemPrompt, buildScopedContext } from "../services/aiContext";
 import { resolveAction, detectOffTopic, detectLanguage } from "../services/intentRouter";
 import { sanitizeAssistantResponse } from '../services/responseSanitizer';
 import { ACTION_TO_ELEMENT } from "../data/sectionRegistry";
@@ -397,7 +398,9 @@ const ChatWidget = ({ isOpen: controlledIsOpen, onOpenChange }) => {
 
             // Stream and collect the full response
             let fullText = "";
-            for await (const chunk of streamCerebras(apiMessages)) {
+            const systemPrompt = generateSystemPrompt();
+            const scopedContext = buildScopedContext(userMsg);
+            for await (const chunk of streamCerebras({ systemPrompt, userMessage: userMsg, scopedContext })) {
                 fullText += chunk;
             }
 
