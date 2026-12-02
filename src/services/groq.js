@@ -1,5 +1,3 @@
-console.log('GROQ KEY:', import.meta.env.VITE_GROQ_API_KEY);
-
 const API_KEY = (
   import.meta.env.VITE_GROQ_API_KEY ||
   import.meta.env.REACT_APP_GROQ_API_KEY ||
