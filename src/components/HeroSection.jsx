@@ -262,7 +262,7 @@ const HeroSection = memo(function HeroSection({ isRevealed = true }) {
           </h2>
 
           <p className="font-sans text-base text-black/60 max-w-xl leading-7 mt-2 px-4">
-            Network Engineer experienced in enterprise multi-vendor environments — FortiGate NGFW, SD-WAN, and hybrid cloud connectivity. Certified in Fortinet, Cisco, Oracle Cloud, and AWS, with a solid engineering foundation across FTTx, embedded systems, IoT, and digital signal processing.
+            Network Engineer specializing in enterprise multi-vendor infrastructure, Next-Generation Firewalls, SD-WAN, and hybrid cloud connectivity. Backed by industry certifications and a strong foundation in end-to-end communication systems, spanning FTTx fiber optics, embedded hardware, and scalable IoT solutions.
           </p>
         </Gsap.div>
 
