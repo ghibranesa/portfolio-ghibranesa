@@ -176,7 +176,7 @@ const ChatWidget = ({ isOpen: controlledIsOpen, onOpenChange }) => {
     const isOpen = controlledIsOpen ?? internalIsOpen;
     const setIsOpen = onOpenChange ?? setInternalIsOpen;
     const [messages, setMessages] = useState([
-        { type: 'bot', text: "System Online. I'm Ghibran's AI Assistant. Type `help` for commands, or ask me anything!" }
+        { type: 'bot', text: "hai! saya **Ghibran** 👋\n\nsilakan tanya soal project, skill, pengalaman, atau sertifikasi saya. ketik `help` untuk lihat perintah yang tersedia." }
     ]);
     const [inputValue, setInputValue] = useState("");
     const [isTyping, setIsTyping] = useState(false);
@@ -555,9 +555,13 @@ const ChatWidget = ({ isOpen: controlledIsOpen, onOpenChange }) => {
                         ))}
 
                         {isTyping && (
-                            <div className="flex gap-2 text-neutral-500">
+                            <div className="flex gap-2 items-center text-neutral-500">
                                 <span className="shrink-0 text-cyan-400 select-none">●</span>
-                                <span className="animate-pulse">_</span>
+                                <span className="flex gap-[3px] items-center h-4">
+                                    <span className="w-1 h-1 rounded-full bg-neutral-400 animate-bounce" style={{ animationDelay: '0ms' }} />
+                                    <span className="w-1 h-1 rounded-full bg-neutral-400 animate-bounce" style={{ animationDelay: '150ms' }} />
+                                    <span className="w-1 h-1 rounded-full bg-neutral-400 animate-bounce" style={{ animationDelay: '300ms' }} />
+                                </span>
                             </div>
                         )}
                         <div ref={messagesEndRef} />
