@@ -10,15 +10,15 @@ const classifyError = (error) => {
     return { type: 'network', message: 'Connection lost. Check your internet and try again.' };
   }
   if (status === 429 || msg.includes('rate limit') || msg.includes('too many')) {
-    return { type: 'rate_limit', message: 'Too many requests. Please wait a moment.' };
+    return { type: 'rate_limit', message: 'lagi overload nih, coba lagi bentar ya 😄' };
   }
   if (status >= 500 || msg.includes('server') || msg.includes('internal')) {
-    return { type: 'server', message: 'Server is temporarily unavailable. Try again shortly.' };
+    return { type: 'server', message: 'server lagi ada gangguan, coba beberapa saat lagi.' };
   }
   if (status === 401 || status === 403 || msg.includes('auth') || msg.includes('api key')) {
-    return { type: 'auth', message: 'Authentication error. Contact the site owner.' };
+    return { type: 'auth', message: 'ada masalah autentikasi, hubungi pemilik site ya.' };
   }
-  return { type: 'unknown', message: 'Something went wrong. Please try again.' };
+  return { type: 'unknown', message: 'ada yang error nih, coba lagi ya.' };
 };
 
 async function* parseOpenAICompatibleStream(response) {

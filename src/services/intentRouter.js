@@ -54,6 +54,11 @@ const ON_TOPIC_OVERRIDES = [
   /ghibran/i,
   /portofolio|portfolio/i,
   /project|projek|proyek/i,
+  // Small talk — allow greetings, thanks, simple questions
+  /^(hai|halo|hello|hi|hey|hei)[!,.\s]*$/i,
+  /^(thanks|thank you|makasih|terima kasih|thx)[!,.\s]*$/i,
+  /^(ok|oke|okay|siap|noted|mantap|keren|bagus)[!,.\s]*$/i,
+  /^(bye|dadah|sampai jumpa|see you)[!,.\s]*$/i,
   ...PROJECT_META.flatMap(p => [
     new RegExp(escapeRegex(p.slug), 'i'),
     new RegExp(escapeRegex(p.title), 'i'),
