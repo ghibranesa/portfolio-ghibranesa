@@ -138,8 +138,8 @@ export function generateSystemPrompt() {
 - Bio: ${profile.bio}
 - Location: ${profile.location}
 - Email: ${profile.email}
-- GitHub: ${profile.socials.github}
 - LinkedIn: ${profile.socials.linkedin}
+- Instagram: ${profile.socials.instagram}
 
 ### YOUR EXPERIENCE
 ${serializeExperience()}

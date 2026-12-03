@@ -23,8 +23,8 @@ export const PORTFOLIO_DATA = {
         location: "Jakarta, Indonesia",
         email: "ghibranesa71576@gmail.com",
         socials: {
-            github: "ghibranesa",
-            linkedin: "ghibranesa"
+            linkedin: "ghibranesa",
+            instagram: "ghibraines"
         }
     },
     experience: [
