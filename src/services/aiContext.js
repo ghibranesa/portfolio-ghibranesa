@@ -5,6 +5,57 @@ import { PROJECT_META } from '../data/projectMeta';
 
 const PROJECT_DETAILS = PROJECT_DETAILS_DATA;
 
+const CERTIFICATIONS = [
+  {
+    name: 'Fortinet NSE 1, 2, & 3',
+    issuer: 'Fortinet',
+    year: '2026',
+    tags: ['FortiGate', 'NGFW', 'SD-WAN', 'Security Fabric', 'Firewall', 'VPN', 'IPS', 'Cybersecurity'],
+  },
+  {
+    name: 'Ruijie RCNA RS & WLAN',
+    issuer: 'Ruijie Networks',
+    year: '2026',
+    tags: ['Routing & Switching', 'WLAN', 'OSPF', 'VLAN', 'STP', 'Enterprise Wi-Fi'],
+  },
+  {
+    name: 'Cisco CCNA NetAcad ITN, SRWE & ENSA',
+    issuer: 'Cisco',
+    year: '2024-2026',
+    tags: ['CCNA', 'Routing', 'Switching', 'OSPF', 'NAT', 'WAN', 'QoS', 'ACL', 'VPN', 'IPv4', 'IPv6'],
+  },
+  {
+    name: 'Oracle Cloud Infrastructure Architect Associate',
+    issuer: 'Oracle',
+    year: '2026',
+    tags: ['OCI', 'Cloud Architecture', 'IAM', 'VCN', 'Compute', 'Load Balancer', 'Object Storage'],
+  },
+  {
+    name: 'AWS Cloud Quest: Cloud Practitioner',
+    issuer: 'Amazon Web Services (AWS)',
+    year: '2026',
+    tags: ['AWS', 'EC2', 'IAM', 'VPC', 'Auto Scaling', 'Cloud Storage', 'High Availability'],
+  },
+  {
+    name: 'Radio Frequency Engineer',
+    issuer: 'BLSDM Komdigi Yogyakarta',
+    year: '2025',
+    tags: ['RF Engineering', 'Drive Test', '4G LTE', 'Cellular Network', 'Network Performance'],
+  },
+  {
+    name: 'KKNI Level II – Computer and Network Engineering',
+    issuer: 'BNSP',
+    year: '2023',
+    tags: ['BNSP', 'KKNI Level II', 'Network Engineering', 'Professional Certification'],
+  },
+  {
+    name: 'Introduction to IoT and Digital Transformation',
+    issuer: 'Cisco',
+    year: '2026',
+    tags: ['IoT', 'Digital Transformation', 'OT Security', 'AI', 'Cloud', 'Big Data'],
+  },
+];
+
 function serializeExperience() {
   return PORTFOLIO_DATA.experience
     .map(exp => `- ${exp.role} at ${exp.company} (${exp.period}): ${exp.description.join(' ')}`)
@@ -36,6 +87,12 @@ function serializeProjects() {
       p.notes ? `Notes: ${p.notes}` : '',
     ].filter(Boolean).join('\n'))
     .join('\n---\n');
+}
+
+function serializeCertifications() {
+  return CERTIFICATIONS
+    .map(c => `- ${c.name} — ${c.issuer} (${c.year}) | skills: ${c.tags.join(', ')}`)
+    .join('\n');
 }
 
 function serializeAchievements() {
@@ -90,9 +147,9 @@ export function buildScopedContext(userMessage) {
 
   const relevantProjects = Object.entries(PROJECT_DETAILS)
     .map(([slug, detail]) => ({ slug, detail, score: scoreProjectRelevance(query, slug, detail) }))
-    .filter(item => item.score >= 2)
+    .filter(item => item.score >= 1)
     .sort((a, b) => b.score - a.score)
-    .slice(0, 2);
+    .slice(0, 3);
 
   const projectSection = relevantProjects.length
     ? relevantProjects
@@ -149,6 +206,9 @@ ${serializeTechStack()}
 
 ### YOUR PROJECTS
 ${serializeProjects()}
+
+### YOUR CERTIFICATIONS
+${serializeCertifications()}
 
 ### YOUR ACHIEVEMENTS & COMPETITIONS
 ${serializeAchievements()}
