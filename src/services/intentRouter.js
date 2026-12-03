@@ -37,13 +37,12 @@ const OFF_TOPIC_PATTERNS = [
   /\b(hitung|calculate|berapa\s+\d|what\s+is\s+\d|\d\s*[+\-*/]\s*\d)/i,
   // General knowledge / trivia
   /\b(siapa\s+presiden|who\s+is\s+the\s+president|capital\s+of|ibu\s*kota)\b/i,
-  /\b(apa\s+itu|what\s+is)\s+(?!ghibran|portofolio|portfolio|project|projek)/i,
   // Weather, news, etc.
   /\b(cuaca|weather|berita|news|gosip)\b/i,
   // Translation / language tasks
   /\b(translate|terjemahkan|artikan)\b/i,
   // Creative writing unrelated to portfolio
-  /\b(cerita|story|puisi|poem|lagu|song|essay)\b/i,
+  /\b(puisi|poem|lagu|song|essay)\b/i,
   // Explicit off-topic
   /\b(game|movie|film|musik|music|resep|recipe|masak|cook)\b/i,
 ];
@@ -253,8 +252,8 @@ export function detectOffTopic(userMessage, lang = 'id') {
   if (!isOffTopic) return null;
 
   return lang === 'en'
-    ? "Hey, that's outside my portfolio scope! Feel free to ask about my projects, skills, or experience."
-    : "Wah, itu di luar konteks portofolio saya. Tanya aja soal project, skill, atau pengalaman saya!";
+    ? "that's a bit outside what i can help with here 😄 feel free to ask about my projects, skills, certifications, or work experience!"
+    : "wah, itu di luar yang bisa saya bantu di sini 😄 tanya aja soal project, skill, sertifikasi, atau pengalaman kerja saya!";
 }
 
 /**
