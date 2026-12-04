@@ -1,153 +1,113 @@
-<div align="center">
-
-```
-╔══════════════════════════════════════════════════════╗
-║          GHIBRAN ESA ANUGRAH — PORTFOLIO             ║
-║          Network Engineer · Jakarta, ID              ║
-╚══════════════════════════════════════════════════════╝
-```
-
-[![MIT License](https://img.shields.io/badge/LICENSE-MIT-84cc16?style=flat-square&labelColor=000000)](LICENSE)
-[![React](https://img.shields.io/badge/REACT-19-84cc16?style=flat-square&labelColor=000000)](https://react.dev)
-[![Vite](https://img.shields.io/badge/VITE-8-84cc16?style=flat-square&labelColor=000000)](https://vite.dev)
-[![Deployed on Vercel](https://img.shields.io/badge/DEPLOYED-VERCEL-84cc16?style=flat-square&labelColor=000000)](https://portfolio-ghibranesa.vercel.app)
-
-**[→ LIVE SITE](https://portfolio-ghibranesa.vercel.app)**
-
-</div>
-
----
+[→ Explore Live Site](https://portfolio-ghibranesa.vercel.app) • [Features](#-ls-features) • [Tech Stack](#-cat-tech-stacktxt) • [Quick Start](#-npm-install--npm-run-dev) • [Customization](#-cat-docscustomizationmd)
 
 ## `$ whoami`
 
-Personal portfolio of **Ghibran Esa Anugrah** — Network Engineer specializing in enterprise networking, FortiGate NGFW, SD-WAN, and hybrid cloud connectivity.
+Personal portfolio of **Ghibran Esa Anugrah** — a Network Engineer specializing in enterprise networking, **FortiGate NGFW**, **SD-WAN**, and **hybrid cloud connectivity**.
 
-Built on **[MotionFolio](https://github.com/zickrian/Portfolio-dev)** by [Firdaus Zickrian](https://github.com/zickrian) · MIT License.
-
----
+> Built on [**MotionFolio**](https://github.com/zickrian/Portfolio-dev) by [Firdaus Zickrian](https://github.com/zickrian) · Licensed under MIT.
 
 ## `$ ls features/`
 
-```
-animations/       GSAP entrance, scroll, and micro-interactions
-smooth-scroll/    Lenis integrated with GSAP ScrollTrigger
-ai-terminal/      In-browser terminal assistant powered by Groq
-case-studies/     Project gallery with detail routes and modals
-responsive/       Mobile · Tablet · Desktop
-a11y/             prefers-reduced-motion respected everywhere
-```
-
----
+| Module | Description | 
+| ----- | ----- | 
+| **`animations/`** | Smooth GSAP entrance, scroll triggers, and micro-interactions | 
+| **`smooth-scroll/`** | Buttery smooth scrolling via Lenis integrated with GSAP ScrollTrigger | 
+| **`ai-terminal/`** | Interactive in-browser terminal assistant powered by Groq AI | 
+| **`case-studies/`** | Curated project gallery complete with dedicated detail routes and modals | 
+| **`responsive/`** | Adaptive layout tailored seamlessly for Mobile, Tablet, and Desktop | 
+| **`a11y/`** | Built with accessibility in mind — respects `prefers-reduced-motion` everywhere | 
 
 ## `$ cat tech-stack.txt`
 
-| Layer | Stack |
-|---|---|
-| **Framework** | React 19 + Vite |
-| **Styling** | Tailwind CSS + `@tailwindcss/typography` |
-| **Animation** | GSAP + ScrollTrigger + Lenis |
-| **Routing** | React Router |
-| **AI** | Groq API (server-side proxy) |
-| **UI libs** | react-markdown · lucide-react · react-icons |
-
----
-
 ## `$ npm install && npm run dev`
 
-```bash
-# Prerequisites: Node.js 22+, npm 10+
+### 1. Local Setup
 
+Ensure you have **Node.js 22+** and **npm 10+** installed on your machine.
+
+```
+# Clone the repository
 git clone https://github.com/ghibranesa/portfolio-ghibranesa.git
 cd portfolio-ghibranesa
+
+# Install dependencies & start development server
 npm install
 npm run dev
+
 ```
 
-Open `http://localhost:5173` in your browser.
+> Local server will run at `http://localhost:5173`.
 
-### Available scripts
+### 2. Available Scripts
 
-```bash
-npm run dev        # start dev server
-npm run build      # production build → build/
-npm run preview    # preview production build
-npm run check      # build + audit dependencies
-npm run format     # format with Prettier
-```
-
----
+| Command | Action | 
+| ----- | ----- | 
+| `npm run dev` | Start the local Vite development server | 
+| `npm run build` | Compile production bundle into `build/` | 
+| `npm run preview` | Locally preview the production build | 
+| `npm run check` | Run production build + audit dependencies | 
+| `npm run format` | Format codebase using Prettier | 
 
 ## `$ cat .env.example`
 
-```env
-# Server-side only — never use VITE_ prefix for this key
+Create a `.env` file in the root directory for the AI Terminal feature:
+
+```
+# Server-side only — NEVER use VITE_ prefix for this key
 GROQ_API_KEY=your_groq_api_key_here
+
 ```
 
-The AI terminal routes all requests through `/api/chat` (serverless proxy).  
-The key **never ships to the browser**. Local terminal commands work without any key.
-
----
+> **Security Note:** All AI terminal requests are routed through `/api/chat` (serverless proxy), ensuring your API key **never ships to the browser**. Standard local terminal commands work out of the box without any API key.
 
 ## `$ cat docs/customization.md`
 
-All content lives in `src/data/` — no layout code to touch.
+All portfolio content is centralized inside `src/data/` — no need to touch layout or component files to update your info.
 
 ```
-portfolioData.js       → profile, experience, tech stack, achievements
-projectMeta.js         → gallery card metadata
-projectDetailsData.js  → case study details (used by cat <slug> and detail pages)
-sectionRegistry.js     → navigable sections (navbar + AI chat)
+src/data/
+├── portfolioData.js       # Profile, work experience, tech stack, & achievements
+├── projectMeta.js         # Gallery card thumbnails & metadata
+├── projectDetailsData.js  # Full case studies (used by `cat <slug>` & detail pages)
+└── sectionRegistry.js     # Navigable sections (linked to navbar & AI chat)
+
 ```
 
-**Add a project:**
-1. Add card metadata → `src/data/projectMeta.js`
-2. Add detail data with matching `slug` → `src/data/projectDetailsData.js`
-3. _(Optional)_ Custom detail component → `src/projectDetails/`
-4. Register it → `src/projectDetails/projectRegistry.js`
+1. Add card metadata to `src/data/projectMeta.js`
 
-**Add a section:**
-1. Add to `src/data/sectionRegistry.js`
-2. Give the rendered component a matching `elementId`
-3. Chat widget and intent router pick it up automatically
+2. Add detailed case study content with a matching `slug` in `src/data/projectDetailsData.js`
 
----
+3. *(Optional)* Build a custom detail component inside `src/projectDetails/`
+
+4. Register the custom component in `src/projectDetails/projectRegistry.js`
+
+
+1. Register the section in `src/data/sectionRegistry.js`
+
+2. Assign a matching `elementId` to your rendered component
+
+3. Both the chat widget and intent router will automatically detect and navigate to it
 
 ## `$ deploy`
 
-Output folder: `build/`  
-Deploy to any static host with serverless function support:
+The production build outputs to the `build/` directory and can be deployed to any static host supporting serverless functions:
 
-```
-Vercel · Netlify · Cloudflare Pages
-```
+> **Deployment Checklist:**
+>
+> * Configure an **SPA fallback** rule so all routes resolve to `index.html`.
+>
+> * Set `ALLOWED_ORIGIN=https://your-domain.com` in your hosting provider's environment variables.
 
-> ⚠️ Configure an SPA fallback so all routes serve `index.html`.  
-> Set `ALLOWED_ORIGIN=https://your-domain.com` in your host's env vars.
+## `$ cat SECURITY.md && CONTRIBUTING.md`
 
----
+* **Security:** API keys are strictly isolated server-side. Refer to [`SECURITY.md`](SECURITY.md) for full hardening notes and vulnerability reporting guidelines.
 
-## `$ cat SECURITY.md`
+* **Contributing:** Pull requests are welcome! Check [`CONTRIBUTING.md`](CONTRIBUTING.md) for branch naming conventions, coding style, and PR guidelines.
 
-API key is kept server-side. See [`SECURITY.md`](SECURITY.md) for full hardening notes and vulnerability reporting.
+  * *Good first issues:* New theme presets, reusable GSAP animation patterns, `prefers-reduced-motion` enhancements, or documentation updates.
 
----
+### `$ cat LICENSE`
 
-## `$ cat CONTRIBUTING.md`
+**MIT License**
 
-PRs welcome. Read [`CONTRIBUTING.md`](CONTRIBUTING.md) for branch naming, coding style, and PR guidelines.
-
-Good first contributions:
-- New theme preset
-- New reusable animation pattern
-- Accessibility / `prefers-reduced-motion` improvements
-- Docs improvements
-
----
-
-## `$ cat LICENSE`
-
-MIT License
-
-Original template © 2026 [Firdaus Zickrian](https://github.com/zickrian)  
-Adapted and deployed by [Ghibran Esa Anugrah](https://github.com/ghibranesa)
+Original template © 2026 [Firdaus Zickrian](https://github.com/zickrian) · Adapted and deployed by [Ghibran Esa Anugrah](https://github.com/ghibranesa)
