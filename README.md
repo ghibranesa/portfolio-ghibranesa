@@ -1,108 +1,67 @@
 <div align="center">
 
-<!-- TOP PILL NAVIGATION BAR -->
-<p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:84cc16&height=200&section=header&text=GHIBRAN%20ESA%20ANUGRAH&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=Network%20Engineer%20%C2%B7%20Jakarta,%20ID&descSize=16&descAlignY=58&descColor=84cc16" width="100%" alt="Header Banner" />
+
+  <br />
+
   <a href="https://portfolio-ghibranesa.vercel.app">
-    <img src="https://img.shields.io/badge/GHIBRAN_ESA_ANUGRAH-0A0A0A?style=for-the-badge&labelColor=0A0A0A" alt="Ghibran Esa Anugrah" />
+    <img src="https://img.shields.io/badge/LIVE_SITE-PORTFOLIO--GHIBRANESA.VERCEL.APP-84cc16?style=for-the-badge&logo=vercel&logoColor=000000&labelColor=000000" alt="Live Site" />
   </a>
-  &nbsp;&nbsp;
-  <a href="#-01--whoami">
-    <img src="https://img.shields.io/badge/ABOUT-F4F4F2?style=for-the-badge&labelColor=F4F4F2&color=0A0A0A" alt="About" />
-  </a>
-  <a href="#-02--features">
-    <img src="https://img.shields.io/badge/FEATURES-F4F4F2?style=for-the-badge&labelColor=F4F4F2&color=0A0A0A" alt="Features" />
-  </a>
-  <a href="#-03--tech-stack">
-    <img src="https://img.shields.io/badge/TOOLKIT-F4F4F2?style=for-the-badge&labelColor=F4F4F2&color=0A0A0A" alt="Toolkit" />
-  </a>
-  <a href="#-04--quick-start">
-    <img src="https://img.shields.io/badge/SETUP-F4F4F2?style=for-the-badge&labelColor=F4F4F2&color=0A0A0A" alt="Setup" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://portfolio-ghibranesa.vercel.app">
-    <img src="https://img.shields.io/badge/LIVE_SITE_%E2%86%97-0A0A0A?style=for-the-badge&color=9BE818&labelColor=0A0A0A" alt="Live Site" />
-  </a>
-</p>
 
-<br />
+  <br /><br />
 
-<!-- DUAL EDITORIAL TICKER BANNERS -->
-<a href="https://portfolio-ghibranesa.vercel.app">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0A0A0A&height=56&section=header&text=NETWORK%20TECHNOLOGIES%20%20%E2%97%86%20%20EMBEDDED%20SYSTEMS%20%20%E2%97%86%20%20INTERNET%20OF%20THINGS&fontColor=9BE818&fontSize=20&fontAlignY=52" width="100%" alt="Banner Top" />
-</a>
-<a href="https://portfolio-ghibranesa.vercel.app">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=9BE818&height=56&section=header&text=NETWORK%20TECHNOLOGIES%20%20%E2%97%86%20%20EMBEDDED%20SYSTEMS%20%20%E2%97%86%20%20ENGINEERING%20SOLUTIONS&fontColor=0A0A0A&fontSize=20&fontAlignY=52" width="100%" alt="Banner Bottom" />
-</a>
+  [![MIT License](https://img.shields.io/badge/LICENSE-MIT-84cc16?style=flat-square&labelColor=000000)](LICENSE)
+  [![React](https://img.shields.io/badge/REACT-19-84cc16?style=flat-square&logo=react&logoColor=84cc16&labelColor=000000)](https://react.dev)
+  [![Vite](https://img.shields.io/badge/VITE-8-84cc16?style=flat-square&logo=vite&logoColor=84cc16&labelColor=000000)](https://vite.dev)
+  [![Tailwind CSS](https://img.shields.io/badge/TAILWIND-CSS-84cc16?style=flat-square&logo=tailwindcss&logoColor=84cc16&labelColor=000000)](https://tailwindcss.com)
+  [![GSAP](https://img.shields.io/badge/GSAP-SCROLLTRIGGER-84cc16?style=flat-square&logo=greensock&logoColor=84cc16&labelColor=000000)](https://gsap.com)
+  [![Deployed on Vercel](https://img.shields.io/badge/DEPLOYED-VERCEL-84cc16?style=flat-square&logo=vercel&logoColor=84cc16&labelColor=000000)](https://portfolio-ghibranesa.vercel.app)
 
-<br /><br />
+  <br />
 
-<!-- TECH & DEPLOYMENT PILLS -->
-<p>
-  <img src="https://img.shields.io/badge/REACT-19-0A0A0A?style=flat-square&logo=react&logoColor=9BE818&labelColor=0A0A0A&color=9BE818" alt="React 19" />
-  <img src="https://img.shields.io/badge/VITE-8-0A0A0A?style=flat-square&logo=vite&logoColor=9BE818&labelColor=0A0A0A&color=9BE818" alt="Vite 8" />
-  <img src="https://img.shields.io/badge/TAILWIND-CSS-0A0A0A?style=flat-square&logo=tailwindcss&logoColor=9BE818&labelColor=0A0A0A&color=9BE818" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/GSAP-LENIS-0A0A0A?style=flat-square&logo=greensock&logoColor=9BE818&labelColor=0A0A0A&color=9BE818" alt="GSAP & Lenis" />
-  <a href="https://portfolio-ghibranesa.vercel.app">
-    <img src="https://img.shields.io/badge/DEPLOYED-VERCEL-0A0A0A?style=flat-square&logo=vercel&logoColor=9BE818&labelColor=0A0A0A&color=9BE818" alt="Deployed on Vercel" />
-  </a>
-  <a href="LICENSE">
-    <img src="https://img.shields.io/badge/LICENSE-MIT-0A0A0A?style=flat-square&labelColor=0A0A0A&color=9BE818" alt="MIT License" />
-  </a>
-</p>
+  **[→ Explore Live Site](https://portfolio-ghibranesa.vercel.app)** &nbsp;·&nbsp; **[Features](#-ls-features)** &nbsp;·&nbsp; **[Tech Stack](#-cat-tech-stacktxt)** &nbsp;·&nbsp; **[Quick Start](#-npm-install--npm-run-dev)** &nbsp;·&nbsp; **[Customization](#-cat-docscustomizationmd)**
 
 </div>
 
 ---
 
-### `● 01 — WHOAMI`
+## `$ whoami`
 
-`BASED IN JAKARTA, INDONESIA  ·  NETWORK ENGINEER`
+Personal portfolio of **Ghibran Esa Anugrah** — Network Engineer specializing in enterprise networking, **FortiGate NGFW**, **SD-WAN**, and **hybrid cloud connectivity**.
 
-# Network Engineer
-
-### Passionate About Enterprise Networking, Network Security, and Smart Technologies
-
-Personal portfolio of **Ghibran Esa Anugrah** — specializing in enterprise networking, **FortiGate NGFW**, **SD-WAN**, and **hybrid cloud connectivity**.
-
-`ENTERPRISE ROUTING & SWITCHING  ·  NEXT-GEN FIREWALLS & SD-WAN  ·  HYBRID CLOUD INTERCONNECT`
-
-> Built on [**MotionFolio**](https://github.com/zickrian/Portfolio-dev) by [Firdaus Zickrian](https://github.com/zickrian) · Licensed under MIT.
+> Built on **[MotionFolio](https://github.com/zickrian/Portfolio-dev)** by [Firdaus Zickrian](https://github.com/zickrian) · Licensed under MIT.
 
 ---
 
-### `● 02 — FEATURES`
+## `$ ls features/`
 
-`ARCHITECTURE  ·  CORE MODULES`
-
-| Index | Module | Specification |
-| :--- | :--- | :--- |
-| `01` | **`animations/`** | GSAP entrance, scroll triggers, and micro-interactions |
-| `02` | **`smooth-scroll/`** | Lenis smooth scrolling integrated with GSAP ScrollTrigger |
-| `03` | **`ai-terminal/`** | Interactive in-browser terminal assistant (`>_`) powered by Groq |
-| `04` | **`case-studies/`** | Project gallery with dedicated detail routes and modals |
-| `05` | **`responsive/`** | Adaptive layout across Mobile, Tablet, and Desktop viewports |
-| `06` | **`a11y/`** | Full `prefers-reduced-motion` compliance respected everywhere |
+| Directory | Description | Status |
+| :--- | :--- | :---: |
+| **`animations/`** | GSAP entrance, scroll triggers, and micro-interactions | ![Active](https://img.shields.io/badge/ACTIVE-84cc16?style=flat-square&labelColor=000000) |
+| **`smooth-scroll/`** | Lenis smooth scrolling integrated with GSAP ScrollTrigger | ![Active](https://img.shields.io/badge/ACTIVE-84cc16?style=flat-square&labelColor=000000) |
+| **`ai-terminal/`** | Interactive in-browser terminal assistant powered by Groq | ![Active](https://img.shields.io/badge/ACTIVE-84cc16?style=flat-square&labelColor=000000) |
+| **`case-studies/`** | Project gallery with dedicated detail routes and modals | ![Active](https://img.shields.io/badge/ACTIVE-84cc16?style=flat-square&labelColor=000000) |
+| **`responsive/`** | Fully adaptive layout across Mobile, Tablet, and Desktop | ![Active](https://img.shields.io/badge/ACTIVE-84cc16?style=flat-square&labelColor=000000) |
+| **`a11y/`** | `prefers-reduced-motion` accessibility respected everywhere | ![Active](https://img.shields.io/badge/ACTIVE-84cc16?style=flat-square&labelColor=000000) |
 
 ---
 
-### `● 03 — TECH STACK`
+## `$ cat tech-stack.txt`
 
-`TOOLKIT  ·  SYSTEM LAYER`
-
-| Layer | Stack |
+| Layer | Technologies |
 | :--- | :--- |
-| **Framework** | React 19 · Vite 8 |
-| **Styling** | Tailwind CSS · `@tailwindcss/typography` |
-| **Animation** | GSAP · ScrollTrigger · Lenis |
-| **Routing** | React Router |
-| **AI Engine** | Groq API (Server-side serverless proxy) |
+| **Framework** | ![React](https://img.shields.io/badge/React_19-000000?style=flat-square&logo=react&logoColor=84cc16) ![Vite](https://img.shields.io/badge/Vite_8-000000?style=flat-square&logo=vite&logoColor=84cc16) |
+| **Styling** | ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-000000?style=flat-square&logo=tailwindcss&logoColor=84cc16) `@tailwindcss/typography` |
+| **Animation** | ![GSAP](https://img.shields.io/badge/GSAP_+_ScrollTrigger-000000?style=flat-square&logo=greensock&logoColor=84cc16) `Lenis` |
+| **Routing** | ![React Router](https://img.shields.io/badge/React_Router-000000?style=flat-square&logo=reactrouter&logoColor=84cc16) |
+| **AI Engine** | `Groq API` (server-side proxy) |
 | **UI Libraries** | `react-markdown` · `lucide-react` · `react-icons` |
 
 ---
 
-### `● 04 — QUICK START`
+## `$ npm install && npm run dev`
 
-`LOCAL ENVIRONMENT  ·  NODE.JS 22+ & NPM 10+`
+> **Prerequisites:** Node.js `22+` and npm `10+`
 
 ```bash
 git clone https://github.com/ghibranesa/portfolio-ghibranesa.git
@@ -113,38 +72,33 @@ npm run dev
 
 Open `http://localhost:5173` in your browser.
 
-#### Available Scripts
+### Available Scripts
 
-| Command | Execution |
+| Command | Description |
 | :--- | :--- |
 | `npm run dev` | Start local development server |
-| `npm run build` | Generate production build into `build/` |
+| `npm run build` | Build production bundle into `build/` |
 | `npm run preview` | Preview production build locally |
 | `npm run check` | Run production build + audit dependencies |
 | `npm run format` | Format codebase with Prettier |
 
 ---
 
-### `● 05 — ENVIRONMENT & SECURITY`
-
-`SERVER-SIDE PROXY  ·  .ENV.EXAMPLE`
+## `$ cat .env.example`
 
 ```env
 # Server-side only — never use VITE_ prefix for this key
 GROQ_API_KEY=your_groq_api_key_here
 ```
 
-* **Zero Client Exposure:** The AI terminal routes all requests through `/api/chat` (serverless proxy). Your API key **never ships to the browser**.
-* **Offline Terminal:** Standard local terminal commands work out of the box without requiring any API key.
-* **Hardening:** See [`SECURITY.md`](SECURITY.md) for complete security notes and vulnerability reporting.
+* **Zero Client Exposure:** The AI terminal routes all requests through `/api/chat` (serverless proxy). The API key **never ships to the browser**.
+* **Offline Fallback:** Local terminal commands work out of the box without any API key.
 
 ---
 
-### `● 06 — CONTENT ARCHITECTURE`
+## `$ cat docs/customization.md`
 
-`DATA-DRIVEN  ·  DOCS/CUSTOMIZATION.MD`
-
-All portfolio content lives inside `src/data/` — no layout or component code needs to be touched.
+All portfolio content lives inside `src/data/` — no layout code needs to be touched.
 
 ```text
 src/data/
@@ -154,52 +108,68 @@ src/data/
 └── sectionRegistry.js     → navigable sections (navbar + AI chat)
 ```
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>ADD A PROJECT</strong><br /><br />
-      1. Add card metadata &rarr; <code>src/data/projectMeta.js</code><br />
-      2. Add detail data with matching <code>slug</code> &rarr; <code>src/data/projectDetailsData.js</code><br />
-      3. <em>(Optional)</em> Custom detail component &rarr; <code>src/projectDetails/</code><br />
-      4. Register it &rarr; <code>src/projectDetails/projectRegistry.js</code>
-    </td>
-    <td width="50%" valign="top">
-      <strong>ADD A SECTION</strong><br /><br />
-      1. Add entry to <code>src/data/sectionRegistry.js</code><br />
-      2. Give the rendered component a matching <code>elementId</code><br />
-      3. Chat widget and intent router pick it up automatically
-    </td>
-  </tr>
-</table>
+<details>
+<summary><strong>[ + ] How to Add a Project</strong></summary>
+<br />
+
+1. Add card metadata in `src/data/projectMeta.js`
+2. Add detail data with a matching `slug` in `src/data/projectDetailsData.js`
+3. *(Optional)* Create a custom detail component in `src/projectDetails/`
+4. Register the component in `src/projectDetails/projectRegistry.js`
+
+</details>
+
+<details>
+<summary><strong>[ + ] How to Add a Section</strong></summary>
+<br />
+
+1. Register the section in `src/data/sectionRegistry.js`
+2. Give the rendered component a matching `elementId`
+3. The chat widget and intent router will pick it up automatically
+
+</details>
 
 ---
 
-### `● 07 — DEPLOYMENT`
+## `$ deploy`
 
-`STATIC HOSTING + SERVERLESS FUNCTIONS  ·  BUILD/`
+Output folder: `build/` — deployable to any static host with serverless function support:
 
-Output directory: `build/` — ready for **Vercel**, **Netlify**, or **Cloudflare Pages**.
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=84cc16)
+![Netlify](https://img.shields.io/badge/Netlify-000000?style=for-the-badge&logo=netlify&logoColor=84cc16)
+![Cloudflare Pages](https://img.shields.io/badge/Cloudflare_Pages-000000?style=for-the-badge&logo=cloudflarepages&logoColor=84cc16)
 
-> **Deployment Requirements**
-> 1. Configure an **SPA fallback** so all routes serve `index.html`.
-> 2. Set `ALLOWED_ORIGIN=https://your-domain.com` in your host's environment variables.
+> **[!] Deployment Notes:**
+> * Configure an **SPA fallback** so all routes serve `index.html`.
+> * Set `ALLOWED_ORIGIN=https://your-domain.com` in your host's environment variables.
+
+---
+
+## `$ cat SECURITY.md`
+
+API keys are strictly kept server-side. See [`SECURITY.md`](SECURITY.md) for full hardening notes and vulnerability reporting.
 
 ---
 
-### `● 08 — CONTRIBUTING & LICENSE`
+## `$ cat CONTRIBUTING.md`
 
-`OPEN SOURCE  ·  MIT`
+Pull requests are welcome. Read [`CONTRIBUTING.md`](CONTRIBUTING.md) for branch naming, coding style, and PR guidelines.
 
-* **Contributing:** Pull requests are welcome. Read [`CONTRIBUTING.md`](CONTRIBUTING.md) for branch naming, coding style, and PR guidelines.
-  * *Good first contributions:* New theme preset, reusable animation pattern, `prefers-reduced-motion` improvements, or documentation updates.
-* **License:** **MIT License** — Original template © 2026 [Firdaus Zickrian](https://github.com/zickrian) · Adapted and deployed by [Ghibran Esa Anugrah](https://github.com/ghibranesa).
+**Good first contributions:**
+* New theme preset
+* New reusable animation pattern
+* Accessibility / `prefers-reduced-motion` improvements
+* Documentation improvements
 
 ---
+
+## `$ cat LICENSE`
+
+**MIT License**
+
+Original template © 2026 [Firdaus Zickrian](https://github.com/zickrian)  
+Adapted and deployed by [Ghibran Esa Anugrah](https://github.com/ghibranesa)
 
 <div align="center">
-
-<a href="https://portfolio-ghibranesa.vercel.app">
-  <img src="https://img.shields.io/badge/%3E__-GHIBRAN_ESA_ANUGRAH_%C2%B7_PORTFOLIO-0A0A0A?style=for-the-badge&color=9BE818&labelColor=0A0A0A" alt="Terminal Footer" />
-</a>
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:84cc16,100:000000&height=100&section=footer" width="100%" alt="Footer Banner" />
 </div>
