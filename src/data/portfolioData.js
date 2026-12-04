@@ -202,6 +202,28 @@ export const PORTFOLIO_DATA = {
             description: "Achieved 2nd Place in the Student Competency Competition of Tegal Regency in the Information Network Cabling category."
         }
     ],
+    education: [
+        {
+            institution: "Politeknik Negeri Semarang (Polines)",
+            degree: "D4 (Sarjana Terapan) Teknik Telekomunikasi",
+            faculty: "Jurusan Teknik Elektro",
+            period: "2022 – 2026",
+            gpa: "3.73 / 4.00",
+            description: [
+                "Fokus di jaringan telekomunikasi, embedded systems, digital signal processing, dan RF engineering.",
+                "Aktif di organisasi kemahasiswaan: Presiden KMBI Polines (2024-2025) dan Sekretaris Umum HMI Komisariat Polines (2025).",
+                "Penerima beasiswa Bidikmisi / KIP-Kuliah selama masa studi."
+            ]
+        },
+        {
+            institution: "SMK Negeri 1 Adiwerna",
+            degree: "Teknik Komputer dan Jaringan (TKJ)",
+            period: "2019 – 2022",
+            description: [
+                "Juara 2 LKS Kabupaten Tegal bidang Information Network Cabling (2022)."
+            ]
+        }
+    ],
     capabilities: [
         "Enterprise Networking & Multi-Vendor Management",
         "NGFW & Network Security (FortiGate)",
