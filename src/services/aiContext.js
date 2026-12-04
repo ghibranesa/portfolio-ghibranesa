@@ -114,19 +114,6 @@ function serializeCapabilities() {
   return PORTFOLIO_DATA.capabilities.map(c => `- ${c}`).join('\n');
 }
 
-
-function serializeEducation() {
-  if (!PORTFOLIO_DATA.education?.length) return 'No education data listed.';
-  return PORTFOLIO_DATA.education
-    .map(e => [
-      `- ${e.degree} — ${e.institution} (${e.period})`,
-      e.gpa ? `  GPA: ${e.gpa}` : '',
-      e.faculty ? `  Faculty: ${e.faculty}` : '',
-      ...(e.description || []).map(d => `  ${d}`),
-    ].filter(Boolean).join('\n'))
-    .join('\n');
-}
-
 function normalize(text) {
   return (text || '').toLowerCase().trim();
 }
@@ -210,9 +197,6 @@ export function generateSystemPrompt() {
 - Email: ${profile.email}
 - LinkedIn: ${profile.socials.linkedin}
 - Instagram: ${profile.socials.instagram}
-
-### YOUR EDUCATION
-${serializeEducation()}
 
 ### YOUR EXPERIENCE
 ${serializeExperience()}

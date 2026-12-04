@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:84cc16,100:000000&height=200&section=header&text=GHIBRAN%20ESA%20ANUGRAH&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=Network%20Engineer%20%C2%B7%20Jakarta,%20ID&descSize=16&descAlignY=58&descColor=84cc16" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:84cc16&height=200&section=header&text=GHIBRAN%20ESA%20ANUGRAH&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=Network%20Engineer%20%C2%B7%20Jakarta,%20ID&descSize=16&descAlignY=58&descColor=84cc16" width="100%" alt="Header Banner" />
 
   <br />
 
@@ -171,5 +171,5 @@ Original template © 2026 [Firdaus Zickrian](https://github.com/zickrian)
 Adapted and deployed by [Ghibran Esa Anugrah](https://github.com/ghibranesa)
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:000000,100:84cc16&height=100&section=footer" width="100%" alt="Footer Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:84cc16,100:000000&height=100&section=footer" width="100%" alt="Footer Banner" />
 </div>
