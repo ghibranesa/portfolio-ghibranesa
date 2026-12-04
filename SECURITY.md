@@ -1,6 +1,6 @@
 # Security Policy
 
-## Supported versions
+## Supported Versions
 
 MotionFolio is an early-stage starter project. Security fixes are applied to the
 latest `main` branch and the most recent release.
@@ -9,68 +9,67 @@ latest `main` branch and the most recent release.
 | ------- | --------- |
 | 0.1.x   | ✅        |
 
-## Frontend API keys are exposed to the browser
+## API Key Architecture
 
-This is the most important security note for this project.
-
-MotionFolio is a **client-side single-page app** built with Vite. Vite inlines every
-environment variable prefixed with `VITE_` (and, in this project, `REACT_APP_`) into
-the **production JavaScript bundle**. That means:
-
-- **Any key in your `.env` ships to the browser** and is readable by anyone who opens
-  your deployed site (via DevTools or by reading the bundled JS).
-- The direct Cerebras call in `src/services/cerebras.js` is **demo-only**. It is fine
-  for local development and quick demos, but **not safe for production** with a
-  private/billable API key.
-
-### Do not expose API keys in frontend code
-
-- Never commit real API keys to the repository.
-- Never rely on `VITE_*` / `REACT_APP_*` variables to "hide" a secret — they are not
-  secret on the client.
-- Keep `.env` files out of version control (they are git-ignored by default).
-
-### Use a server-side / serverless proxy for AI provider keys
-
-For production, move the AI provider call behind a backend you control so the API key
-stays a **server-side secret**:
+This project routes all AI requests through a **server-side proxy** at `/api/chat`.
+Your `GROQ_API_KEY` is stored as a server-only environment variable (Vercel, Netlify,
+etc.) and **never** included in the client bundle.
 
 ```text
-Browser (frontend)  ->  Your serverless API route  ->  AI provider (Cerebras, etc.)
-                        (holds the secret key)
+Browser (frontend)  →  /api/chat (serverless proxy)  →  Groq API
+                        (holds GROQ_API_KEY securely)
 ```
 
-The serverless function reads the key from a server-only environment variable (no
-`VITE_`/`REACT_APP_` prefix), calls the provider, and streams the response back to the
-browser. The frontend then calls your own endpoint instead of the provider directly.
+### Rules to follow
 
-See [docs/ai-terminal.md](docs/ai-terminal.md) for a recommended architecture and a
-proxy example.
+- **Never** prefix your Groq key with `VITE_` or `REACT_APP_`. Those prefixes cause
+  Vite to inline the value into the production JavaScript bundle, making it publicly
+  readable by anyone who opens your site.
+- **Never** commit real API keys to the repository. The `.env` file is git-ignored
+  by default — keep it that way.
+- Rotate any key that may have been exposed in a client bundle or committed to
+  version control.
 
-### Other hardening tips
+### Hardening the proxy (`api/chat.js`)
 
-- Add rate limiting and basic abuse protection to any proxy endpoint you deploy.
-- Restrict allowed origins (CORS) on your proxy to your own domain.
-- Rotate any key that may have been committed or shipped in a client bundle.
-- Set spending limits / usage caps with your AI provider.
+The default proxy intentionally stays minimal to remain easy to understand. For
+production deployments with meaningful API usage, consider adding:
 
-## Reporting a vulnerability
+- **Input validation:** strip or reject unexpected fields (`model`, `max_tokens`,
+  `temperature`) before forwarding to Groq, so the frontend's limits cannot be
+  bypassed by calling the proxy directly.
+- **Input length cap:** reject requests where the combined message content exceeds
+  a reasonable token budget (e.g. 4 000 characters).
+- **Rate limiting:** limit requests per IP or per session to prevent quota
+  exhaustion. Vercel KV, Upstash Redis, or a simple in-memory counter can serve
+  this purpose for low-traffic sites.
+- **CORS restriction:** validate the `Origin` header and reject requests that do
+  not originate from your own domain.
+- **Spending cap:** set a monthly spend limit on your Groq account as a last-resort
+  safeguard.
+
+## Reporting a Vulnerability
 
 If you discover a security vulnerability, please report it responsibly:
 
-1. **Preferred:** open a GitHub issue at
-   https://github.com/zickrian/Portfolio-dev/issues. For sensitive reports, please
-   avoid including exploit details in the public issue and ask for a private contact
-   channel first.
-2. **Maintainer contact:** you may also reach the maintainer through the contact
-   details listed on the live site / repository profile.
+1. **Open a GitHub issue** at
+   https://github.com/ghibranesa/portfolio-ghibranesa/issues.  
+   For sensitive reports, please avoid including exploit details in the public issue
+   and ask for a private contact channel first.
+2. **Maintainer contact:** reach Ghibran through the contact details listed on the
+   live portfolio site.
 
 Please include:
 
 - A clear description of the issue and its impact.
 - Steps to reproduce (proof of concept if possible).
-- Affected version/commit.
+- Affected version or commit.
 
 We will acknowledge your report, investigate, and aim to provide a fix or mitigation
-as quickly as is reasonable for a community project. Please give us reasonable time to
+as quickly as is reasonable for a community project. Please allow reasonable time to
 address the issue before any public disclosure.
+
+---
+
+*Original template by [Firdaus Zickrian](https://github.com/zickrian) —
+[MotionFolio](https://github.com/zickrian/Portfolio-dev), MIT License.*

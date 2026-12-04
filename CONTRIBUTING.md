@@ -15,8 +15,8 @@ By participating in this project, you agree to abide by our
 ## Install
 
 ```bash
-git clone https://github.com/zickrian/Portfolio-dev.git
-cd Portfolio-dev
+git clone https://github.com/ghibranesa/portfolio-ghibranesa.git
+cd portfolio-ghibranesa
 npm install
 ```
 
@@ -27,9 +27,9 @@ npm run dev
 ```
 
 Vite prints a local URL (typically `http://localhost:5173`). The AI terminal
-assistant is optional — local commands work without any API key. See the
-[Environment Variables](README.md#environment-variables) section if you want to
-enable AI chat.
+assistant is optional — local commands work without any API key. See
+[Environment Variables](README.md#environment-variables) if you want to enable
+AI chat.
 
 Before opening a pull request, make sure the production build passes:
 
@@ -80,8 +80,7 @@ and more likely to stall.
 - **Imports:** use relative imports consistent with existing files.
 - **Naming:** `camelCase` for variables/functions, `PascalCase` for components,
   `SCREAMING_SNAKE_CASE` for exported constant data (e.g., `PORTFOLIO_DATA`).
-- **No secrets in code:** never commit API keys. `VITE_*` / `REACT_APP_*` variables
-  are bundled into the client — see [SECURITY.md](SECURITY.md).
+- **No secrets in code:** never commit API keys. See [SECURITY.md](SECURITY.md).
 - Keep comments meaningful; explain the "why", not the obvious "what".
 
 ## Good first contributions
@@ -89,8 +88,6 @@ and more likely to stall.
 - Add a new theme preset (colors/fonts via `tailwind.config.js` + `src/index.css`).
 - Add a new reusable animation pattern to `src/utils/gsapAnimate.jsx`.
 - Improve accessibility or expand `prefers-reduced-motion` coverage.
-- Add a serverless proxy example for the AI assistant (see
-  [docs/ai-terminal.md](docs/ai-terminal.md)).
 - Improve documentation in `docs/` or the README.
 - Add a new example portfolio section.
 
@@ -102,3 +99,8 @@ Use the issue templates:
 - [Feature request](.github/ISSUE_TEMPLATE/feature_request.md)
 
 Thank you for helping make MotionFolio better!
+
+---
+
+*Original template by [Firdaus Zickrian](https://github.com/zickrian) —
+[MotionFolio](https://github.com/zickrian/Portfolio-dev), MIT License.*

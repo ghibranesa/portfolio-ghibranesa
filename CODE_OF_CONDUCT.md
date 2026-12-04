@@ -58,9 +58,9 @@ or offline event.
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be reported
 to the community leaders responsible for enforcement via a GitHub issue at
-https://github.com/zickrian/Portfolio-dev/issues or through the maintainer contact
-listed in the repository. All complaints will be reviewed and investigated promptly
-and fairly.
+https://github.com/ghibranesa/portfolio-ghibranesa/issues or through the maintainer
+contact listed in the repository. All complaints will be reviewed and investigated
+promptly and fairly.
 
 All community leaders are obligated to respect the privacy and security of the
 reporter of any incident.
@@ -72,3 +72,8 @@ version 2.1, available at
 https://www.contributor-covenant.org/version/2/1/code_of_conduct.html.
 
 [homepage]: https://www.contributor-covenant.org
+
+---
+
+*Adopted from the original MotionFolio project by
+[Firdaus Zickrian](https://github.com/zickrian).*

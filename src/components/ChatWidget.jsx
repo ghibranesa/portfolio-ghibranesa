@@ -360,7 +360,7 @@ const ChatWidget = ({ isOpen: controlledIsOpen, onOpenChange }) => {
         if (!userMsg) return;
 
         // Save to command history
-        setCommandHistory(prev => [...prev, userMsg]);
+        setCommandHistory(prev => [...prev.slice(-49), userMsg]);
         historyIndexRef.current = -1;
         savedInputRef.current = "";
         setInputValue("");
@@ -589,6 +589,7 @@ const ChatWidget = ({ isOpen: controlledIsOpen, onOpenChange }) => {
                             className="flex-1 bg-transparent border-none outline-none text-lime-400 text-base font-mono caret-lime-400"
                             disabled={isTyping || isStreaming}
                             autoFocus
+                            maxLength={800}
                             aria-label="Terminal input"
                         />
                         <button type="submit" className="hidden">Send</button>
