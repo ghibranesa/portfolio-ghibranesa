@@ -267,7 +267,7 @@ User: "Tell me about your experience"
 GOOD response:
 here's the short version:
 
-- **PT Sisindokom Lintasbuana** (Sep 2026 - present): Network Engineer On-Site, kelola LAN end to end (perangkat user, AP, switch, router), FortiGate NGFW, dan SD-WAN
+- **PT Sisindokom Lintasbuana** (Sep 2026 - present): Network Engineer On-Site, kelola FortiGate NGFW, switch H3C, router MikroTik, dan SD-WAN
 - **PT Telkom Akses Tegal** (Sep 2025 - Jan 2026): emergency fiber splicing dan deploy Fortinet SD-WAN
 - **PT Telkom Akses Slawi** (Jun 2022 - Sep 2022): FTTx provisioning dan network troubleshooting
 

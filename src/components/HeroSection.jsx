@@ -262,7 +262,7 @@ const HeroSection = memo(function HeroSection({ isRevealed = true }) {
           </h2>
 
           <p className="font-sans text-base text-black/60 max-w-xl leading-7 mt-2 px-4">
-            Network Engineer specializing in enterprise networking, from user devices and Wi-Fi to multi-vendor switching, routing, Next-Generation Firewalls, and SD-WAN. Backed by industry certifications and a strong foundation in end-to-end communication systems, spanning FTTx fiber optics, embedded hardware, and scalable IoT solutions.
+            Network Engineer specializing in enterprise networking: multi-vendor switching and routing, Next-Generation Firewalls, and SD-WAN. Backed by industry certifications and a strong foundation in end-to-end communication systems, spanning FTTx fiber optics, embedded hardware, and scalable IoT solutions.
           </p>
         </Gsap.div>
 

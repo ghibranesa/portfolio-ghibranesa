@@ -32,7 +32,7 @@ export const PORTFOLIO_DATA = {
             company: "PT Sisindokom Lintasbuana",
             role: "Network Engineer On-Site",
             period: "Sep 2026 - Present",
-            description: ["Deployed onsite at PT Alia Digital Printex / Modinity Group under TELIN project, operating the site LAN end to end: FortiGate NGFW, MikroTik routers, H3C switches, Wi-Fi access points, user devices, and dual-ISP SD-WAN with IPsec VPN and BGP routing."]
+            description: ["Deployed onsite at PT Alia Digital Printex / Modinity Group under TELIN project, managing FortiGate NGFW, MikroTik routers, H3C switches, and dual-ISP Fortinet SD-WAN with IPsec VPN and BGP dynamic routing."]
         },
         {
             company: "PT Telkom Akses Service Area Tegal",
