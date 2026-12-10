@@ -22,8 +22,8 @@ const CAPABILITIES = [
     icon: Wrench,
   },
   {
-    title: 'SD-WAN & Cloud Interconnect',
-    desc: 'Configuring SD-WAN policies, multi-WAN failover, high-availability IPsec VPN tunnels, and BGP dynamic routing for cloud integrations.',
+    title: 'SD-WAN & Secure Connectivity',
+    desc: 'Configuring SD-WAN policies, multi-WAN failover, high-availability IPsec VPN tunnels, and BGP dynamic routing for resilient site-to-site connectivity.',
     icon: Workflow,
   },
   {

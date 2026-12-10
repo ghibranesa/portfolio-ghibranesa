@@ -18,8 +18,8 @@
 export const PORTFOLIO_DATA = {
     profile: {
         name: "Ghibran",
-        role: "Network Engineer",
-        bio: "Network Engineer experienced in enterprise multi-vendor environments — FortiGate NGFW, SD-WAN, and hybrid cloud connectivity. Certified in Fortinet, Cisco, Oracle Cloud, and AWS, with a solid engineering foundation across FTTx, embedded systems, IoT, and digital signal processing.",
+        role: "Enterprise LAN & Network Operations Engineer",
+        bio: "Network Engineer experienced in enterprise multi-vendor networking — LAN operations, switching and routing, FortiGate NGFW, and SD-WAN. Certified in Fortinet, Cisco, Oracle, and AWS, with a solid engineering foundation across FTTx, embedded systems, IoT, and digital signal processing.",
         location: "Jakarta, Indonesia",
         email: "ghibranesa71576@gmail.com",
         socials: {
@@ -32,7 +32,7 @@ export const PORTFOLIO_DATA = {
             company: "PT Sisindokom Lintasbuana",
             role: "Network Engineer On-Site",
             period: "Sep 2026 - Present",
-            description: ["Deployed onsite at PT Alia Digital Printex / Modinity Group under TELIN project, managing FortiGate NGFW, MikroTik routers, H3C switches, Fortinet SD-WAN, and GCP HA Cloud VPN with BGP dynamic routing."]
+            description: ["Deployed onsite at PT Alia Digital Printex / Modinity Group under TELIN project, operating the site LAN end to end: FortiGate NGFW, MikroTik routers, H3C switches, Wi-Fi access points, user devices, and dual-ISP SD-WAN with IPsec VPN and BGP routing."]
         },
         {
             company: "PT Telkom Akses Service Area Tegal",
@@ -205,9 +205,8 @@ export const PORTFOLIO_DATA = {
     capabilities: [
         "Enterprise Networking & Multi-Vendor Management",
         "NGFW & Network Security (FortiGate)",
-        "SD-WAN & Hybrid Cloud Connectivity",
+        "SD-WAN & Secure Site-to-Site Connectivity",
         "FTTx & Fiber Optic Infrastructure",
-        "Cloud Networking",
         "RF, IoT & Embedded Systems",
     ],
 };

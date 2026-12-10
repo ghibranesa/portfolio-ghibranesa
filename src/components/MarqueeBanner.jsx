@@ -1,13 +1,13 @@
 import { memo } from 'react';
 
 const skills = [
-  'Telecommunications',
-  'Network Technologies',
-  'Embedded Systems',
-  'Internet of Things',
-  'Engineering Solutions',
+  'Enterprise Networking',
+  'LAN Operations',
+  'Switching & Routing',
+  'Next-Gen Firewall',
+  'SD-WAN',
+  'Network Monitoring',
   'System Integration',
-  'Research & Development',
   'Technical Troubleshooting',
 ];
 

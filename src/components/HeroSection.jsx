@@ -258,11 +258,11 @@ const HeroSection = memo(function HeroSection({ isRevealed = true }) {
           className="flex flex-col items-center gap-2 mt-0"
         >
           <h2 className="text-[clamp(1.35rem,4.2vw,2.25rem)] font-bold text-black/80 tracking-tight flex items-center justify-center flex-wrap gap-2 px-2">
-            Building <span className="bg-lime-400/30 px-2 rounded-md ring-1 ring-lime-500/20">Reliable</span>Engineering Solutions<span className="text-lime-500 font-extrabold -ml-1">.</span>
+            Building <span className="bg-lime-400/30 px-2 rounded-md ring-1 ring-lime-500/20">Reliable</span>Networks<span className="text-lime-500 font-extrabold -ml-1">.</span>
           </h2>
 
           <p className="font-sans text-base text-black/60 max-w-xl leading-7 mt-2 px-4">
-            Network Engineer specializing in enterprise multi-vendor infrastructure, Next-Generation Firewalls, SD-WAN, and hybrid cloud connectivity. Backed by industry certifications and a strong foundation in end-to-end communication systems, spanning FTTx fiber optics, embedded hardware, and scalable IoT solutions.
+            Network Engineer specializing in enterprise networking, from user devices and Wi-Fi to multi-vendor switching, routing, Next-Generation Firewalls, and SD-WAN. Backed by industry certifications and a strong foundation in end-to-end communication systems, spanning FTTx fiber optics, embedded hardware, and scalable IoT solutions.
           </p>
         </Gsap.div>
 

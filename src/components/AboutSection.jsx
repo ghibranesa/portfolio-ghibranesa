@@ -94,7 +94,7 @@ const STATS = [
 
 const CAPABILITIES = [
   'Enterprise Networking & Security',
-  'SD-WAN & Hybrid Cloud',
+  'SD-WAN & Secure Connectivity',
   'FTTx & Fiber Optics',
   'RF & Wireless',
   'Embedded & IoT Systems',
@@ -376,7 +376,7 @@ const AboutSection = memo(function AboutSection() {
               className="flex items-center gap-3 mb-8 md:mb-9"
             >
               <span className="font-mono text-[10px] md:text-[10.5px] uppercase tracking-[0.2em] text-black/35">
-                Enterprise Routing &amp; Switching · Next-Gen Firewalls &amp; SD-WAN · Hybrid Cloud Interconnect · FTTx &amp; IoT Systems
+                Enterprise Networking · Routing &amp; Switching · Next-Gen Firewalls &amp; SD-WAN · FTTx &amp; IoT Systems
               </span>
             </Gsap.div>
 
@@ -389,7 +389,7 @@ const AboutSection = memo(function AboutSection() {
               className="space-y-4 text-[15px] md:text-[15.5px] font-light text-black/60 leading-[1.88] max-w-[580px]"
             >
               <p>
-                I'm <strong className="text-black font-semibold">Ghibran</strong>, a Network Engineer dedicated to building and maintaining reliable enterprise infrastructure. In my current role, I manage daily network operations, multi-vendor routing and switching, Next-Generation Firewalls, SD-WAN optimization, and secure hybrid cloud connectivity to ensure high system availability and seamless business operations.
+                I'm <strong className="text-black font-semibold">Ghibran</strong>, a Network Engineer dedicated to building and maintaining reliable enterprise infrastructure. In my current role, I manage daily network operations, multi-vendor routing and switching, Next-Generation Firewalls, SD-WAN optimization, and secure site-to-site connectivity to ensure high system availability and seamless business operations.
               </p>
 
               <p>

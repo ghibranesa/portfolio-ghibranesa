@@ -38,7 +38,6 @@ import {
     SiWireshark,
     SiOpenvpn,
     SiWireguard,
-    SiGooglecloud,
     SiGrafana,
 } from "react-icons/si";
 
@@ -51,16 +50,13 @@ const ZabbixBoxIcon = (props) => (
 
 const stackCategories = [
     {
-        title: "Networking & Cloud Infrastructure", 
-        description: "Enterprise network, multi-cloud systems & monitoring",
+        title: "Networking Infrastructure & Monitoring", 
+        description: "Enterprise networking, firewall, switching & monitoring",
         skills: [
             { name: "Cisco", icon: SiCisco },
             { name: "MikroTik", icon: SiMikrotik },
             { name: "Huawei", icon: SiHuawei },
             { name: "Fortinet", icon: SiFortinet },
-            { name: "AWS", icon: (props) => <Icon icon="simple-icons:amazonaws" {...props} /> },
-            { name: "Oracle", icon: (props) => <Icon icon="cib:oracle" {...props} /> },
-            { name: "Google Cloud", icon: SiGooglecloud },
             { name: "Grafana", icon: SiGrafana },
             { name: "Zabbix", icon: ZabbixBoxIcon },
             { name: "Wireshark", icon: SiWireshark },
