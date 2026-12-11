@@ -373,7 +373,7 @@ const Certifications = () => {
             </h2>
 
             <p className="mt-5 text-[14px] md:text-[15px] font-light leading-[1.8] text-black/60 max-w-[320px]">
-              Professional certifications in networking, telecommunications, and engineering that validate technical competency and commitment to continuous learning.
+              Professional certifications in networking and engineering that validate technical competency and commitment to continuous learning.
             </p>
 
             <div className="mt-7 grid grid-cols-2 gap-2.5">

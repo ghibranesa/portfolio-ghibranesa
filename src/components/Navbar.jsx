@@ -9,7 +9,7 @@ const NAV_ITEMS = [
   { label: 'About', sectionId: 'about-section' },
   { label: 'Projects', sectionId: 'project-section' },
   { label: 'Experience', sectionId: 'experience-section' },
-  { label: 'Toolkit', sectionId: 'tech-stack-section' },
+  { label: 'Tech Stack', sectionId: 'tech-stack-section' },
   { label: 'Skills', sectionId: 'capabilities-section' },
 ];
 
@@ -121,6 +121,7 @@ const Navbar = memo(function Navbar() {
           className={`group pointer-events-auto flex items-center gap-3 px-5 py-2.5 rounded-full backdrop-blur-md border transition-all duration-500 cursor-pointer ${isOnDarkSection ? 'bg-black/25 border-white/25 shadow-[0_8px_24px_rgba(0,0,0,0.22)]' : scrolled ? 'bg-white/80 border-black/5 shadow-[0_8px_32px_rgba(0,0,0,0.04)]' : 'bg-transparent border-transparent'}`}
         >
           {/* UBAH INI: Logo Name */}
+          <img src="/logo192.png" alt="" aria-hidden="true" className="h-6 w-6 object-contain" />
           <span className={`text-sm font-black tracking-[0.16em] md:tracking-[0.2em] uppercase transition-colors duration-300 ${isOnDarkSection ? 'text-white' : 'text-black'}`}>
             Ghibran Esa Anugrah
           </span>

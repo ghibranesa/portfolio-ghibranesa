@@ -18,7 +18,7 @@
 export const PORTFOLIO_DATA = {
     profile: {
         name: "Ghibran",
-        role: "Enterprise LAN & Network Operations Engineer",
+        role: "Network Engineer",
         bio: "Network Engineer experienced in enterprise multi-vendor networking — LAN operations, switching and routing, FortiGate NGFW, and SD-WAN. Certified in Fortinet, Cisco, Oracle, and AWS, with a solid engineering foundation across FTTx, embedded systems, IoT, and digital signal processing.",
         location: "Jakarta, Indonesia",
         email: "ghibranesa71576@gmail.com",
@@ -60,15 +60,15 @@ export const PORTFOLIO_DATA = {
         },
     ],
     techStack: [
-        // Networking & Telecommunications
-        { name: "Cisco", category: "Networking & Telecommunications" },
-        { name: "MikroTik / The Dude", category: "Networking & Telecommunications" },
-        { name: "Fortinet", category: "Networking & Telecommunications" },
-        { name: "Huawei", category: "Networking & Telecommunications" },
-        { name: "Wireshark", category: "Networking & Telecommunications" },
-        { name: "Cacti", category: "Networking & Telecommunications" },
-        { name: "Fiber Optic", category: "Networking & Telecommunications" },
-        { name: "FTTH", category: "Networking & Telecommunications" },
+        // Networking
+        { name: "Cisco", category: "Networking" },
+        { name: "MikroTik / The Dude", category: "Networking" },
+        { name: "Fortinet", category: "Networking" },
+        { name: "Huawei", category: "Networking" },
+        { name: "Wireshark", category: "Networking" },
+        { name: "Cacti", category: "Networking" },
+        { name: "Fiber Optic", category: "Networking" },
+        { name: "FTTH", category: "Networking" },
         // Embedded Systems & IoT
         { name: "ESP32", category: "Embedded Systems & IoT" },
         { name: "Arduino", category: "Embedded Systems & IoT" },

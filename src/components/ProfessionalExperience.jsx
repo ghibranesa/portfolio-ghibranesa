@@ -32,7 +32,7 @@ const experiences = [
     description: [
       'Manage and secure the enterprise network under a managed services contract: FortiGate NGFW, MikroTik routers, and H3C switches, covering monitoring, change management, and incident resolution.',
       'Run dual-ISP Fortinet SD-WAN with performance-SLA rules and automatic failover that kept business traffic flowing during ISP outages, with root causes escalated to the providers.',
-      'Delivered planned changes with config backups before and after: FortiOS 7.6.6 to 7.6.8 upgrade, Application Control profiles, VLAN and subnet redesign, inbound NAT and firewall policy with IP whitelisting, and SPAN mirroring for a security monitoring sensor.',
+      'Delivered planned changes with config backups before and after: Application Control profiles, VLAN and subnet redesign, inbound NAT and firewall policy with IP whitelisting, and SPAN mirroring for a security monitoring sensor.',
       'Maintain weekly device configuration backups, VLAN segmentation, and secure remote access via FortiClient VPN.',
     ],
     documentUrl: '',
@@ -294,7 +294,7 @@ const ProfessionalExperience = () => {
             </h2>
 
             <p className="mt-5 text-[14px] md:text-[15px] font-light leading-[1.8] text-black/60 max-w-[320px]">
-              Professional experiences in telecommunications engineering, organizational leadership, and technical collaboration that have strengthened my engineering, communication, and problem-solving skills.
+              Professional experience and organizational involvement across enterprise networking, fiber optic infrastructure, and team leadership that have strengthened my engineering, communication, and problem-solving skills.
             </p>
 
             <div className="mt-7 grid grid-cols-2 gap-2.5">

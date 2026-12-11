@@ -2,11 +2,12 @@ import { memo } from 'react';
 
 const skills = [
   'Enterprise Networking',
-  'LAN Operations',
-  'Switching & Routing',
-  'Next-Gen Firewall',
+  'Routing & Switching',
+  'Network Security',
   'SD-WAN',
-  'Network Monitoring',
+  'FTTx Fiber Optics',
+  'Embedded Systems',
+  'Internet of Things',
   'System Integration',
   'Technical Troubleshooting',
 ];

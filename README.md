@@ -27,7 +27,7 @@
 
 ## `$ whoami`
 
-Personal portfolio of **Ghibran Esa Anugrah** — Enterprise LAN & Network Operations Engineer specializing in enterprise networking, **FortiGate NGFW**, **SD-WAN**, and **secure site-to-site connectivity**.
+Personal portfolio of **Ghibran Esa Anugrah** — Network Engineer specializing in enterprise networking, **FortiGate NGFW**, **SD-WAN**, and **secure site-to-site connectivity**.
 
 > Built on **[MotionFolio](https://github.com/zickrian/Portfolio-dev)** by [Firdaus Zickrian](https://github.com/zickrian) · Licensed under MIT.
 

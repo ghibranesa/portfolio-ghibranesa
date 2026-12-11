@@ -376,7 +376,7 @@ const AboutSection = memo(function AboutSection() {
               className="flex items-center gap-3 mb-8 md:mb-9"
             >
               <span className="font-mono text-[10px] md:text-[10.5px] uppercase tracking-[0.2em] text-black/35">
-                Enterprise Networking · Routing &amp; Switching · Next-Gen Firewalls &amp; SD-WAN · FTTx &amp; IoT Systems
+                Enterprise Networking · Routing &amp; Switching · Next-Gen Firewalls &amp; SD-WAN · FTTx &amp; IoT Systems · RF &amp; Embedded Hardware
               </span>
             </Gsap.div>
 
@@ -389,11 +389,11 @@ const AboutSection = memo(function AboutSection() {
               className="space-y-4 text-[15px] md:text-[15.5px] font-light text-black/60 leading-[1.88] max-w-[580px]"
             >
               <p>
-                I'm <strong className="text-black font-semibold">Ghibran</strong>, a Network Engineer dedicated to building and maintaining reliable enterprise infrastructure. In my current role, I manage daily network operations, multi-vendor routing and switching, Next-Generation Firewalls, SD-WAN optimization, and secure site-to-site connectivity to ensure high system availability and seamless business operations.
+                I'm <strong className="text-black font-semibold">Ghibran</strong>, a Network Engineer dedicated to building and maintaining reliable, secure enterprise infrastructure. In my current role, I oversee daily network operations, multi-vendor routing and switching, Next-Generation Firewalls, SD-WAN optimization, and site-to-site connectivity to ensure high availability and seamless business continuity.
               </p>
 
               <p>
-                My technical foundation spans end-to-end communication systems, from FTTx fiber optic infrastructure and RF concepts to embedded hardware and scalable IoT applications, developed through hands-on engineering roles, industry internships, and organizational leadership. I am committed to delivering secure, optimized, and scalable network solutions that solve complex technical challenges and create long-term impact.
+                My engineering approach is backed by a broad, end-to-end technical foundation. Before specializing in enterprise networks, I built hands-on experience across the full communication stack, spanning FTTx fiber optics, RF fundamentals, embedded hardware, and scalable IoT systems, honed through industry internships and technical leadership roles. Combining this cross-disciplinary insight with core network security, I focus on delivering resilient, scalable solutions that solve complex infrastructure challenges.
               </p>
             </Gsap.div>
 

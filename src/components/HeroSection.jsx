@@ -1,6 +1,6 @@
 import { memo, useRef, useState, useEffect } from 'react';
 import { Gsap, useGsapReducedMotion, useGsapScroll, useGsapTransform } from '../utils/gsapAnimate';
-// UBAH INI: Icon disesuaikan dengan tema jaringan/telekomunikasi
+// UBAH INI: Icon disesuaikan dengan tema jaringan
 import { Terminal, Network, Server, Cpu, Download, ArrowUpRight } from 'lucide-react';
 
 // Shared Intl formatter — created once, reused on every tick

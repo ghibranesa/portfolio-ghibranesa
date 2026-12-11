@@ -74,7 +74,7 @@ const Footer = memo(function Footer() {
                 <span className="text-lime-400 transform inline-block italic pr-4">CONNECT.</span>
               </h2>
               <p className="font-sans text-sm md:text-base text-white/60 max-w-md leading-7 md:leading-8">
-              Feel free to reach out for collaborations, telecommunications discussions, electronics projects, or just to say hello. Always open to exploring new opportunities in telecommunications and electronics.
+              Feel free to reach out for collaborations, networking discussions, engineering projects, or just to say hello. Always open to exploring new opportunities in networking and engineering.
               </p>
             </div>
           </div>
@@ -147,7 +147,8 @@ const Footer = memo(function Footer() {
             00:00:00 LOCAL
           </div>
 
-          <div className="font-mono text-[10px] md:text-xs text-white/40 uppercase tracking-[0.14em] md:tracking-[0.2em] text-center md:text-right">
+          <div className="flex items-center justify-center md:justify-end gap-2 font-mono text-[10px] md:text-xs text-white/40 uppercase tracking-[0.14em] md:tracking-[0.2em] text-center md:text-right">
+            <img src="/logo192.png" alt="" aria-hidden="true" className="h-4 w-4 md:h-5 md:w-5 object-contain" />
             &copy; {new Date().getFullYear()} GHIBRAN ESA ANUGRAH. ALL RIGHTS RESERVED.
           </div>
         </div>

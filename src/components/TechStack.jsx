@@ -130,7 +130,7 @@ const TechStack = () => {
                 >
                     <div className="w-2 h-2 bg-lime-400 rounded-full" />
                     <span className="font-mono text-[10px] md:text-xs font-bold uppercase tracking-[0.18em] md:tracking-[0.26em] text-white/40">
-                        04. Engineer_Toolkit
+                        04. Tech_Stack
                     </span>
                     <div className="flex-1 h-[1px] bg-white/10" />
                 </Gsap.div>
@@ -147,8 +147,8 @@ const TechStack = () => {
                             transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
                             className="text-3xl sm:text-5xl lg:text-7xl font-black uppercase tracking-tighter leading-[0.98] sm:leading-[0.95] text-white"
                         >
-                            Engineer<br />
-                            <span className="text-lime-400">Toolkit.</span>
+                            Tech<br />
+                            <span className="text-lime-400">Stack.</span>
                         </Gsap.h2>
 
                         <Gsap.div
@@ -159,7 +159,7 @@ const TechStack = () => {
                             className="mt-6 md:mt-8 font-sans text-sm md:text-base text-white/55 leading-7 md:leading-8 max-w-sm"
                         >
                             <p>
-                                Networking platforms, embedded systems, and engineering software, supported by programming capabilities, to design, integrate, and deploy reliable telecommunication and IoT solutions.
+                                Networking platforms, embedded systems, and engineering software, supported by programming capabilities, to design, integrate, and deploy reliable network and IoT solutions.
                             </p>
                         </Gsap.div>
                     </div>
