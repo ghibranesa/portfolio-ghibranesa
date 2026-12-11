@@ -14,7 +14,7 @@ const experiences = [
     logo: '/images/organizations/sisindokom.png',
     role: 'Network Engineer On-Site',
     period: 'Sep 2026 - Present',
-    impact: 'Deployed onsite at PT Alia Digital Printex / Modinity Group under PT Telekomunikasi Indonesia Internasional (TELIN) project, maintaining high-availability network operations across FortiGate firewalls, MikroTik routers, H3C switches, and multi-WAN infrastructure.',
+    impact: 'Deployed onsite at an enterprise client site, maintaining high-availability network operations across FortiGate firewalls, MikroTik routers, H3C switches, and multi-WAN infrastructure.',
     stack: [
       'FortiGate Firewall',
       'MikroTik Router',
