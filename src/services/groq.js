@@ -73,7 +73,7 @@ export async function* streamGroq({ systemPrompt, userMessage, scopedContext = '
       body: JSON.stringify({
         model: 'openai/gpt-oss-20b',
         max_tokens: 1000,
-        temperature: 0.7,
+        temperature: 0.3,
         stream: true,
         messages,
       }),

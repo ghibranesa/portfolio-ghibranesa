@@ -257,8 +257,8 @@ export function detectOffTopic(userMessage, lang = 'id') {
   if (!isOffTopic) return null;
 
   return lang === 'en'
-    ? "that's a bit outside what i can help with here 😄 feel free to ask about my projects, skills, certifications, or work experience!"
-    : "wah, itu di luar yang bisa saya bantu di sini 😄 tanya aja soal project, skill, sertifikasi, atau pengalaman kerja saya!";
+    ? "that's a bit outside what i can help with here 😄 i'm Ghibran's assistant, so ask me about his projects, skills, education, certifications, or work experience. for anything else, please contact him directly."
+    : "wah, itu di luar yang bisa saya bantu di sini 😄 saya asisten Ghibran, jadi bisa jawab soal project, skill, pendidikan, sertifikasi, atau pengalaman kerjanya. untuk hal lain, silakan hubungi Ghibran langsung.";
 }
 
 /**

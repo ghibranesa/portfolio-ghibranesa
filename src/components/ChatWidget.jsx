@@ -176,7 +176,7 @@ const ChatWidget = ({ isOpen: controlledIsOpen, onOpenChange }) => {
     const isOpen = controlledIsOpen ?? internalIsOpen;
     const setIsOpen = onOpenChange ?? setInternalIsOpen;
     const [messages, setMessages] = useState([
-        { type: 'bot', text: "hai! saya **Ghibran** 👋\n\nsilakan tanya soal project, skill, pengalaman, atau sertifikasi saya. ketik `help` untuk lihat perintah yang tersedia." }
+        { type: 'bot', text: "hai! saya **asisten AI Ghibran** 👋\n\nsilakan tanya soal project, skill, pengalaman, pendidikan, atau sertifikasi Ghibran. ketik `help` untuk lihat perintah yang tersedia." }
     ]);
     const [inputValue, setInputValue] = useState("");
     const [isTyping, setIsTyping] = useState(false);
@@ -399,7 +399,9 @@ const ChatWidget = ({ isOpen: controlledIsOpen, onOpenChange }) => {
             // Stream and collect the full response
             let fullText = "";
             const systemPrompt = generateSystemPrompt();
-            const scopedContext = buildScopedContext(userMsg);
+            // include the last two user turns so short follow-ups ("kapan?") keep their topic
+            const recentUserText = apiMessages.filter(m => m.role === 'user').slice(-2).map(m => m.content).join(' ');
+            const scopedContext = buildScopedContext(recentUserText);
             for await (const chunk of streamGroq({ systemPrompt, userMessage: userMsg, scopedContext, conversationHistory: apiMessages })) {
                 fullText += chunk;
             }
@@ -411,8 +413,8 @@ const ChatWidget = ({ isOpen: controlledIsOpen, onOpenChange }) => {
 
             const safeText = sanitizeAssistantResponse(fullText.trim())
                 || (lang === 'en'
-                    ? 'I can help with my portfolio projects, skills, and experience. Ask me anything there.'
-                    : 'Aku bisa bantu jawab soal portofolio, project, skill, dan pengalaman aku.');
+                    ? "I can help with Ghibran's projects, skills, education, and experience. For anything else, please contact him directly."
+                    : 'saya bisa bantu jawab soal project, skill, pendidikan, dan pengalaman Ghibran. untuk hal lain, silakan hubungi Ghibran langsung.');
 
             await typewriteMessage(safeText, setMessages, forceScrollToBottom);
 
@@ -569,11 +571,12 @@ const ChatWidget = ({ isOpen: controlledIsOpen, onOpenChange }) => {
 
                     {/* Quick Options */}
                     <div className="px-3 py-2 border-t border-neutral-800 bg-[#0c0c0c] flex gap-2 overflow-x-auto no-scrollbar">
-                        <button onClick={() => quickAction("Ceritain pengalaman kerja kamu")} className="text-[10px] text-neutral-400 border border-neutral-700 px-2 py-0.5 rounded hover:border-lime-400 hover:text-lime-400 transition-colors whitespace-nowrap" aria-label="Ask about experience">./experience</button>
-                        <button onClick={() => quickAction("Project apa yang paling kamu banggain?")} className="text-[10px] text-neutral-400 border border-neutral-700 px-2 py-0.5 rounded hover:border-lime-400 hover:text-lime-400 transition-colors whitespace-nowrap" aria-label="Ask about projects">./projects</button>
-                        <button onClick={() => quickAction("Sertifikasi apa yang kamu punya?")} className="text-[10px] text-neutral-400 border border-neutral-700 px-2 py-0.5 rounded hover:border-lime-400 hover:text-lime-400 transition-colors whitespace-nowrap" aria-label="Ask about certifications">./certif</button>
-                        <button onClick={() => quickAction("Tech stack kamu apa aja?")} className="text-[10px] text-neutral-400 border border-neutral-700 px-2 py-0.5 rounded hover:border-lime-400 hover:text-lime-400 transition-colors whitespace-nowrap" aria-label="Ask about tech stack">./stack</button>
-                        <button onClick={() => quickAction("Gimana cara hubungi kamu?")} className="text-[10px] text-neutral-400 border border-neutral-700 px-2 py-0.5 rounded hover:border-lime-400 hover:text-lime-400 transition-colors whitespace-nowrap" aria-label="Ask about contact">./contact</button>
+                        <button onClick={() => quickAction("Ceritain pengalaman kerja Ghibran")} className="text-[10px] text-neutral-400 border border-neutral-700 px-2 py-0.5 rounded hover:border-lime-400 hover:text-lime-400 transition-colors whitespace-nowrap" aria-label="Ask about experience">./experience</button>
+                        <button onClick={() => quickAction("Project apa aja yang dikerjain Ghibran?")} className="text-[10px] text-neutral-400 border border-neutral-700 px-2 py-0.5 rounded hover:border-lime-400 hover:text-lime-400 transition-colors whitespace-nowrap" aria-label="Ask about projects">./projects</button>
+                        <button onClick={() => quickAction("Sertifikasi apa aja yang dimiliki Ghibran?")} className="text-[10px] text-neutral-400 border border-neutral-700 px-2 py-0.5 rounded hover:border-lime-400 hover:text-lime-400 transition-colors whitespace-nowrap" aria-label="Ask about certifications">./certif</button>
+                        <button onClick={() => quickAction("Pendidikan Ghibran apa?")} className="text-[10px] text-neutral-400 border border-neutral-700 px-2 py-0.5 rounded hover:border-lime-400 hover:text-lime-400 transition-colors whitespace-nowrap" aria-label="Ask about certifications">./education</button>
+                        <button onClick={() => quickAction("Tech stack Ghibran apa aja?")} className="text-[10px] text-neutral-400 border border-neutral-700 px-2 py-0.5 rounded hover:border-lime-400 hover:text-lime-400 transition-colors whitespace-nowrap" aria-label="Ask about tech stack">./stack</button>
+                        <button onClick={() => quickAction("Gimana cara menghubungi Ghibran?")} className="text-[10px] text-neutral-400 border border-neutral-700 px-2 py-0.5 rounded hover:border-lime-400 hover:text-lime-400 transition-colors whitespace-nowrap" aria-label="Ask about contact">./contact</button>
                     </div>
 
                     {/* Input Area */}

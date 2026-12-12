@@ -2,128 +2,14 @@ import { useMemo, useState } from 'react';
 import { Gsap, GsapPresence } from '../utils/gsapAnimate';
 // Note: scroll-triggered entrance animations removed from this section intentionally
 import { Plus, Calendar, Building2, Sparkles, ArrowUpRight, ExternalLink } from 'lucide-react';
+import { EXPERIENCES as experiences } from '../data/siteContent';
 
 // HOW TO ADD/CHANGE ORGANIZATION LOGOS:
 // 1. Put your logo image into: public/images/organizations/<filename>.webp
 // 2. Update the `logo` field below with the path.
 // Example: logo: "/images/organizations/telkom-akses.webp"
 
-const experiences = [
-  {
-    company: 'PT Sisindokom Lintasbuana',
-    logo: '/images/organizations/sisindokom.png',
-    role: 'Network Engineer On-Site',
-    period: 'Sep 2026 - Present',
-    impact: 'Deployed onsite at an enterprise client site, maintaining high-availability network operations across FortiGate firewalls, MikroTik routers, H3C switches, and multi-WAN infrastructure.',
-    stack: [
-      'FortiGate Firewall',
-      'MikroTik Router',
-      'H3C Switch',
-      'FortiClient VPN',
-      'Fortinet SD-WAN',
-      'Traffic Shaping & QoS',
-      'IPsec VPN & BGP',
-      'VLAN Segmentation',
-      'Application Control',
-      'SPAN Port Mirroring',
-      'ISP Escalation',
-      'Network Monitoring',
-    ],
-    description: [
-      'Manage and secure the enterprise network under a managed services contract: FortiGate NGFW, MikroTik routers, and H3C switches, covering monitoring, change management, and incident resolution.',
-      'Run dual-ISP Fortinet SD-WAN with performance-SLA rules and automatic failover that kept business traffic flowing during ISP outages, with root causes escalated to the providers.',
-      'Delivered planned changes with config backups before and after: Application Control profiles, VLAN and subnet redesign, inbound NAT and firewall policy with IP whitelisting, and SPAN mirroring for a security monitoring sensor.',
-      'Maintain weekly device configuration backups, VLAN segmentation, and secure remote access via FortiClient VPN.',
-    ],
-    documentUrl: '',
-    documentLabel: 'View Certificate',
-  },
-  {
-    company: 'PT Telkom Akses Service Area Tegal',
-    logo: '/images/organizations/telkom-akses-tegal.png',
-    role: 'Intern Staff',
-    period: 'Sep 2025 - Jan 2026',
-    impact: 'Executed emergency fusion splicing on a severed 144-core fiber feeder cable, deployed Fortinet SD-WAN for enterprise clients, and maintained FTTx infrastructure with 99%+ network availability.',
-    stack: [
-      'Fiber Optic (144 Core)',
-      'Fusion Splicing',
-      'OTDR Testing',
-      'FTTx Infrastructure (OLT/ODC/ODP)',
-      'Fortinet SD-WAN',
-      'Enterprise Networking',
-    ],
-    description: [
-      'Executed emergency fusion splicing for a severed 144-core fiber optic feeder cable at Jl. Gajah Mada Tegal, restoring high-capacity backbone connectivity under critical time pressure while maintaining 99%+ network availability.',
-      'Deployed and configured Fortinet SD-WAN solutions for corporate clients including PT Indomarco Prismatama, optimizing enterprise network traffic management and ensuring routing stability across distributed sites.',
-      'Maintained OLT, ODC, and ODP infrastructure integrity across the service area and performed OTDR testing for fault location, attenuation verification, and link loss measurement across all reconstructed fiber spans.',
-    ],
-    documentUrl: 'https://drive.google.com/file/d/1goMK1iPJ6q9SuzkG6tlm3wm1jheW3Sp5/view?usp=drive_link',
-    documentLabel: 'View Certificate',
-  },
-  {
-    company: 'PT Telkom Akses Slawi',
-    logo: '/images/organizations/telkom-akses-slawi.png',
-    role: 'Intern Staff',
-    period: 'Jun 2022 - Sep 2022',
-    impact: 'Provisioned 30+ IndiHome & IndiBiz subscribers with full triple-play validation and sustained 95%+ SLA compliance across all onsite network incident resolutions.',
-    stack: [
-      'FTTx (IndiHome/IndiBiz)',
-      'ONT & STB Configuration',
-      'OPM Signal Testing',
-      'IPTV & VoIP Validation',
-      'Field Onsite Troubleshooting',
-    ],
-    description: [
-      'Provisioned, configured, and deployed ONT and STB devices with drop-cable installations for 30+ new IndiHome and IndiBiz subscribers, validating IPTV, VoIP, and broadband parameters using Optical Power Meter (OPM) to meet installation quality standards.',
-      'Resolved onsite customer network incidents with a 95%+ SLA compliance rate by accurately diagnosing line faults, replacing damaged hardware, and re-optimizing signal parameters per Telkom Akses operational standards.',
-    ],
-    documentUrl: 'https://drive.google.com/file/d/1jku3q9mMc-lWrccUvVwt7NEgZ02jxG4a/view?usp=drive_link',
-    documentLabel: 'View Certificate',
-  },
-  {
-    company: 'Keluarga Mahasiswa Bidikmisi Politeknik Negeri Semarang',
-    logo: '/images/organizations/kmb-polines.png',
-    role: 'President',
-    period: 'Sep 2024 - Sep 2025',
-    impact: 'Directed an executive board of 50+ members across 13 academic programs and secured strategic sponsorships from 8 corporate partners to fund 2 flagship organizational events.',
-    stack: [
-      'Organizational Leadership',
-      'Strategic Planning',
-      'Executive Management',
-      'Corporate Partnership',
-      'Program Development',
-      'Public Relations',
-    ],
-    description: [
-      'Directed organizational strategy and managed an executive board of 50+ members to successfully plan, execute, and evaluate 13 academic and non-academic development programs throughout the tenure.',
-      'Secured strategic sponsorships with 8 corporate partners through structured proposal development and stakeholder negotiation, funding 2 flagship organizational events to full operational scale.',
-      "Represented the organization in institutional engagements with university leadership and external partners, strengthening the organization's strategic positioning and inter-organizational collaboration network.",
-    ],
-    documentUrl: 'https://drive.google.com/file/d/1DUbNnJUapmppm_fdLRmctlHoU_81BvpH/view?usp=drive_link',
-    documentLabel: 'View Certificate',
-  },
-  {
-    company: 'Himpunan Mahasiswa Islam (HMI) Komisariat Polines',
-    logo: '/images/organizations/hmi-polines.png',
-    role: 'General Secretary',
-    period: 'Jun 2025 - Nov 2026',
-    impact: 'Managed central administrative operations across 105+ official letters and 2 major proposals while coordinating 15+ executive meetings to ensure organizational reporting transparency.',
-    stack: [
-      'Administrative Management',
-      'Official Documentation',
-      'Executive Coordination',
-      'Proposal Writing',
-      'Organizational Governance',
-    ],
-    description: [
-      'Managed central administrative operations by drafting 105+ official letters, 2 major organizational proposals, and complete event documentation to maintain institutional correspondence standards.',
-      'Coordinated 15+ executive meetings by preparing structured agendas, facilitating strategic alignment sessions, and producing accountability reports to enhance organizational governance transparency.',
-      'Served as the primary administrative liaison between executive leadership, working units, and external institutions, ensuring consistent information flow and operational continuity across all organizational activities.',
-    ],
-    documentUrl: '',
-    documentLabel: 'View Certificate',
-  },
-];
+
 
 function getStartYear(period) {
   const match = period.match(/\b20\d{2}\b/);
